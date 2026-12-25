@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="usage_numbers">Anonymous usage numbers</string>
+	<string name="usage_question">Allow usage numbers?</string>
+	<string name="usage_question_text">Zapp Next then counts anonymously which parts of the app are used. That shows what is needed. You can change it at any time in the settings under More.</string>
+	<string name="usage_details">What is sent?</string>
+	<string name="usage_allow">Allow</string>
+	<string name="usage_refuse">Don\'t allow</string>
+	<string name="usage_sent">Sent are the start of the app, the kind of page you open (for example search), whether you use downloads, the sleep timer or rows of your own, the version of the app and of Android, the kind of device and the language.</string>
+	<string name="usage_never_sent">Never sent are titles, channels, search texts, your history or any id of you or your device.</string>
+	<string name="usage_server">Like every website, the server sees your IP address. It uses it to find the approximate place and an id that changes every month. The address itself is not stored with the numbers.</string>
+</resources>

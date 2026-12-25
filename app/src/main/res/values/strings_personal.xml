@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="source_choice">Anbieter</string>
+	<plurals name="episodes_count">
+		<item quantity="one">%d Folge</item>
+		<item quantity="other">%d Folgen</item>
+	</plurals>
+	<string name="available_until">bis %s</string>
+	<string name="row_for_you">Für dich</string>
+	<string name="because_watched">Weil du %s geschaut hast</string>
+	<string name="row_because_watched">Weil du etwas geschaut hast</string>
+	<string name="more_like_this">Mehr davon</string>
+	<string name="row_expiring">Bald nicht mehr verfügbar</string>
+	<string name="last_day">Nur noch heute</string>
+	<plurals name="days_left">
+		<item quantity="one">Noch %d Tag</item>
+		<item quantity="other">Noch %d Tage</item>
+	</plurals>
+	<string name="expires_tomorrow">Nur noch bis morgen: %s</string>
+	<string name="mark_season_watched">Alle Folgen als gesehen markieren</string>
+</resources>

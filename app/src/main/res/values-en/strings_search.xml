@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="search_prompt">Series, films, shows</string>
+	<string name="space">Space</string>
+	<string name="delete_letter">Delete last letter</string>
+	<string name="clear_text">Clear text</string>
+	<string name="recent_searches">Recent searches</string>
+	<string name="forget_search">Forget “%s”</string>
+	<string name="categories">Categories</string>
+	<string name="genres">Genres</string>
+	<string name="filter_all">All</string>
+	<string name="filter_videos">Videos</string>
+	<string name="no_results">Nothing found for “%s”.</string>
+	<string name="no_results_without_query">Nothing found.</string>
+	<string name="search_further">Search further</string>
+
+	<string name="filter">Filter</string>
+	<string name="filter_broadcasters">Channels</string>
+	<string name="filter_min">At least</string>
+	<string name="filter_max">At most</string>
+	<string name="filter_at_least">At least %d min</string>
+	<string name="filter_at_most">At most %d min</string>
+	<string name="filter_subtitles">Subtitles</string>
+	<string name="filter_with_subtitles">Only with subtitles</string>
+	<string name="filter_remove">Remove filter</string>
+	<string name="filter_none">No filter</string>
+	<string name="filter_hint_search">A length only counts for films and videos. Only ARD and ZDF say in their search whether there are subtitles, the others are missing then.</string>
+
+	<string name="customize_search">Customise search</string>
+	<string name="sort_order">Sort order</string>
+	<string name="sort_hint">Only what is already loaded is sorted.</string>
+	<string name="sort_relevance">Relevance</string>
+	<string name="sort_newest">Newest first</string>
+	<string name="sort_shortest">Shortest first</string>
+	<string name="sort_longest">Longest first</string>
+	<string name="standard_filter">Default filter</string>
+	<string name="remember_searches">Remember searches</string>
+	<string name="forget_searches">Delete search history</string>
+	<string name="forget_searches_question">All saved searches are deleted.</string>
+	<string name="stop_remembering">Stop remembering</string>
+	<string name="stop_remembering_question">New searches are no longer remembered and the previous ones are deleted.</string>
+	<string name="search_sections">Before you type</string>
+	<string name="reset_search_question">Reset sort order, default filter and sections of the search?</string>
+
+	<string name="save_as_row">Save as row</string>
+	<string name="saved_as_row">Saved as row</string>
+	<string name="own_rows">Own rows</string>
+	<string name="own_row_name">Name of the row</string>
+	<string name="own_rows_full">You already have 10 rows of your own.</string>
+	<string name="own_row_hint">The row appears on the home page.</string>
+	<string name="save">Save</string>
+	<string name="delete_row">Delete row</string>
+
+	<string name="classic_mode">Classic mode</string>
+	<string name="classic_mode_summary">Without the home page: only live, search and my list, as in the old Zapp</string>
+	<string name="whole_mediathek_as_list">Whole library as a list</string>
+	<string name="classic_prompt">Search the library</string>
+	<plurals name="searches_count">
+		<item quantity="one">%d search</item>
+		<item quantity="other">%d searches</item>
+	</plurals>
+	<plurals name="result_count">
+		<item quantity="one">%s result</item>
+		<item quantity="other">%s results</item>
+	</plurals>
+	<string name="result_count_more">More than %s results</string>
+	<string name="customize_classic">Customise classic mode</string>
+	<string name="row_look">Rows</string>
+	<string name="look_compact">Compact</string>
+	<string name="look_normal">Normal</string>
+	<string name="look_with_picture">With picture</string>
+	<string name="shown_facts">Shown details</string>
+	<string name="fact_channel">Channel</string>
+	<string name="fact_topic">Topic</string>
+	<string name="fact_date">Date</string>
+	<string name="fact_duration">Length</string>
+	<string name="fact_description">Description</string>
+	<string name="tap_action">On tap</string>
+	<string name="tap_details">Open details</string>
+	<string name="tap_play">Play at once</string>
+	<string name="reset_classic_question">Reset all settings of the classic mode?</string>
+	<string name="share">Share</string>
+	<string name="share_link">Share link</string>
+	<string name="play_in_other_app">Play in another app</string>
+	<string name="show_website">Open website</string>
+	<string name="with_subtitles">with subtitles</string>
+	<string name="mark_watched">Mark as watched</string>
+	<string name="mark_unwatched">Mark as unwatched</string>
+</resources>

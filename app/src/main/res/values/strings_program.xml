@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="program">Programm</string>
+	<string name="today">Heute</string>
+	<string name="tomorrow">Morgen</string>
+	<string name="program_now">Jetzt, seit %s Uhr</string>
+	<string name="program_show_facts">%1$s, %2$s – %3$s Uhr, %4$s</string>
+	<string name="watch_live">Live ansehen</string>
+
+	<string name="reminder_add">Erinnern</string>
+	<string name="reminder_remove">Erinnerung löschen</string>
+	<string name="reminder_set">Erinnerung ist an</string>
+	<string name="reminder_hint">Du bekommst etwa 5 Minuten vorher eine Mitteilung.</string>
+	<string name="reminder_text">Um %1$s Uhr auf %2$s</string>
+	<string name="notification_channel_name_reminders">Erinnerungen an Sendungen</string>
+
+	<string name="follow_series">Serie folgen</string>
+	<string name="series_followed">Du folgst der Serie</string>
+	<string name="follow_series_hint">Zapp Next sucht mehrmals am Tag nach neuen Folgen und schickt dir eine Mitteilung. Sie kann etwas später kommen, nachts kommt keine.</string>
+	<string name="new_episode">Neue Folge: %s</string>
+	<plurals name="new_episodes">
+		<item quantity="one">%d neue Folge</item>
+		<item quantity="other">%d neue Folgen</item>
+	</plurals>
+	<string name="notification_channel_name_new_episodes">Neue Folgen</string>
+
+	<string name="notifications">Mitteilungen</string>
+	<string name="notifications_off">Ausgeschaltet. Erinnerungen, neue Folgen und bald endende Videos siehst du nur in der App.</string>
+	<string name="notifications_off_hint">Mitteilungen sind für Zapp Next ausgeschaltet.</string>
+	<string name="notifications_open_settings">Einstellungen öffnen</string>
+</resources>

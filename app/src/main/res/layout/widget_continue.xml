@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/widget_root"
+	style="@style/WidgetRoot"
+	android:orientation="vertical">
+
+	<LinearLayout
+		android:id="@+id/widget_tiles"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1"
+		android:baselineAligned="false"
+		android:orientation="horizontal" />
+
+	<LinearLayout
+		android:id="@+id/widget_empty"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:orientation="vertical">
+
+		<TextView
+			android:id="@+id/widget_heading"
+			style="@style/WidgetText"
+			android:text="@string/continue_watching" />
+
+		<TextView
+			android:id="@+id/widget_hint"
+			style="@style/WidgetText.Secondary"
+			android:maxLines="4"
+			android:text="@string/widget_nothing_started" />
+	</LinearLayout>
+
+</LinearLayout>

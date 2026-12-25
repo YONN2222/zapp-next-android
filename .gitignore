@@ -42,6 +42,8 @@ captures/
 
 # Keystore files
 *.jks
+*.keystore
+*.p12
 
 ### Android Patch ###
 gen-external-apklibs
@@ -70,3 +72,6 @@ gradle-app.setting
 /app/release
 /app/releases
 /prototype.txt
+
+# Kotlin compiler sessions
+.kotlin/

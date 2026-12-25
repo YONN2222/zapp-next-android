@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="settings">Einstellungen</string>
+	<string name="reset_page_question">Alles auf dieser Seite zurücksetzen?</string>
+
+	<string name="general">Allgemein</string>
+	<string name="start_page">Start mit</string>
+	<string name="last_opened">Zuletzt geöffnet</string>
+	<string name="language_tag">de</string>
+	<string name="app_language">Sprache der App</string>
+	<string name="bottom_bar">Leiste unten</string>
+
+	<string name="broadcasters">Sender und Mediatheken</string>
+	<string name="channel_off_everywhere">Der Sender verschwindet überall in der App.</string>
+	<string name="all_channels_off">Hier sind alle Sender ausgeschaltet.</string>
+	<string name="move_entry_up">%s nach oben</string>
+
+	<string name="appearance">Darstellung</string>
+	<string name="card_size">Größe der Cover</string>
+	<string name="size_small">Klein</string>
+	<string name="size_normal">Normal</string>
+	<string name="size_large">Groß</string>
+	<string name="card_titles">Titel unter Covern</string>
+	<string name="glass_look">Glas</string>
+	<string name="glass_clear">Klar</string>
+	<string name="glass_normal">Normal</string>
+	<string name="glass_solid">Deckend</string>
+
+	<string name="live_view">Ansicht</string>
+	<string name="view_cards">Karten</string>
+	<string name="view_list">Liste</string>
+	<string name="first_filter">Zuerst zeigen</string>
+	<string name="live_filter_all">Alle</string>
+	<string name="live_filter_favorites">Favoriten</string>
+	<string name="live_filter_regional">Regional</string>
+	<string name="live_filter_kids">Kinder</string>
+	<string name="channel_shortcuts">Sender am App-Symbol</string>
+	<string name="channel_shortcuts_summary">Halte das Symbol von Zapp Next gedrückt, um diese Sender zu öffnen. Höchstens 4.</string>
+
+	<string name="playback">Wiedergabe</string>
+	<string name="skip_length">Sprungweite</string>
+	<plurals name="seconds">
+		<item quantity="one">%d Sekunde</item>
+		<item quantity="other">%d Sekunden</item>
+	</plurals>
+	<string name="next_episode_auto">Nächste Folge automatisch</string>
+	<string name="preferred_audio">Bevorzugter Ton</string>
+	<string name="picture_quality">Bildqualität</string>
+	<string name="audio_german">Deutsch</string>
+	<string name="audio_original">Originalversion</string>
+	<string name="preferred_subtitles">Untertitel</string>
+	<string name="subtitles_automatic">Automatisch</string>
+	<string name="subtitles_always">Immer an</string>
+	<string name="subtitles_never">Aus</string>
+	<string name="quality_wifi">Qualität im WLAN</string>
+	<string name="quality_mobile">Qualität über mobile Daten</string>
+	<string name="quality_low">Niedrig</string>
+	<string name="quality_medium">Mittel</string>
+	<string name="quality_high">Hoch</string>
+	<string name="quality_ask">Nachfragen</string>
+	<string name="locks_landscape">Videos immer im Querformat</string>
+	<string name="pip_on_back">Beim Verlassen Bild im Bild</string>
+	<string name="pip_on_back_summary">Das Video läuft in einem kleinen Fenster weiter.</string>
+
+	<string name="storage">Speicher</string>
+	<string name="downloads_only_wifi">Downloads nur im WLAN</string>
+	<string name="downloads_sd_card">Downloads auf SD-Karte</string>
+	<string name="downloads_sd_card_summary">Nur, wenn eine Karte eingelegt ist.</string>
+	<string name="clear_cache">Zwischenspeicher leeren</string>
+	<string name="clear_cache_question">Bilder und Listen werden bei Bedarf neu geladen. Downloads, Fortschritt, Merkliste und Einstellungen bleiben.</string>
+	<string name="reset_progress">Fortschritt zurücksetzen</string>
+	<string name="reset_progress_question">Zapp Next vergisst bei allen Videos, wie weit du sie gesehen hast. Downloads bleiben.</string>
+
+	<string name="about">Über Zapp Next</string>
+	<string name="about_slogan">Alle Mediatheken. Eine App.</string>
+	<string name="about_description">ARD, ZDF, ARTE und mehr in einer App. Kostenlos, ohne Werbung, ohne Konto.</string>
+	<string name="about_independent">Zapp Next ist ein unabhängiger Fork von Zapp und keine App der Sender.</string>
+	<string name="about_version">Version</string>
+	<string name="about_changes">Neuerungen</string>
+	<string name="about_questions">Häufige Fragen</string>
+	<string name="about_licences">Lizenzen</string>
+	<string name="about_source">Quelltext</string>
+	<string name="about_original">Das ursprüngliche Zapp</string>
+	<string name="about_original_summary">Von Christine Coenen und vielen Helfern, Teil von MediathekView</string>
+	<string name="about_project">MediathekView</string>
+	<string name="about_project_summary">Liefert die Liste aller Mediatheken</string>
+	<string name="open_website">Webseite öffnen</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	style="@style/WidgetRoot"
+	android:orientation="vertical">
+
+	<ImageView
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_marginBottom="6dp"
+		android:layout_weight="1"
+		android:importantForAccessibility="no"
+		android:scaleType="fitCenter"
+		android:src="@drawable/widget_cover_placeholder" />
+
+	<TextView
+		style="@style/WidgetText"
+		android:text="@string/continue_watching" />
+
+	<ProgressBar
+		style="?android:attr/progressBarStyleHorizontal"
+		android:layout_width="match_parent"
+		android:layout_height="3dp"
+		android:layout_marginTop="4dp"
+		android:progress="40"
+		android:progressDrawable="@drawable/widget_progress" />
+
+</LinearLayout>

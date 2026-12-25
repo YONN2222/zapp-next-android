@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="year_title">Your Zapp year</string>
+	<string name="year_of">Your Zapp year %1$d</string>
+	<string name="year_card_text">Look back on %1$d</string>
+	<string name="year_too_little">A Zapp year needs at least 3 hours. Until then, enjoy watching.</string>
+	<string name="year_hours">Your time</string>
+	<string name="year_hours_detail">hours in %1$d</string>
+	<string name="year_series">Your series</string>
+	<string name="year_shows">Your top shows</string>
+	<string name="year_channel">Your broadcaster</string>
+	<string name="year_genre">Your genre</string>
+	<string name="year_month">Your busiest month</string>
+	<string name="year_evening">Your longest evening</string>
+	<string name="year_viewer">You are</string>
+	<string name="year_titles_on_picture">Titles on the picture</string>
+	<string name="year_previous">Back</string>
+	<string name="year_next">Next</string>
+	<string name="viewer_night_owl">Night owl</string>
+	<string name="viewer_night_owl_text">Things only get going for you after 10 pm.</string>
+	<string name="viewer_crime">Crime nose</string>
+	<string name="viewer_crime_text">No case is safe from you.</string>
+	<string name="viewer_docs">Documentary fan</string>
+	<string name="viewer_docs_text">You want to know how the world works.</string>
+	<string name="viewer_comedy">Comedy lover</string>
+	<string name="viewer_comedy_text">You like it funny.</string>
+	<string name="viewer_films">Film night person</string>
+	<string name="viewer_films_text">Best of all a story from start to finish.</string>
+	<string name="viewer_marathon">Series marathoner</string>
+	<string name="viewer_marathon_text">One more episode.</string>
+	<string name="viewer_explorer">Explorer</string>
+	<string name="viewer_explorer_text">You watch a bit of everything.</string>
+</resources>

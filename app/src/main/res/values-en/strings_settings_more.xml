@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="settings_more">More</string>
+	<string name="backup_and_sync">Backup and sync</string>
+	<string name="more">More</string>
+	<string name="following">Following</string>
+	<string name="delete_downloads_title">Delete all downloads</string>
+	<string name="delete_downloads_message">All downloaded videos are deleted from this device.</string>
+	<string name="delete_saved_title">Remove saved titles</string>
+	<string name="delete_saved_message">All saved titles are removed from My list.</string>
+</resources>

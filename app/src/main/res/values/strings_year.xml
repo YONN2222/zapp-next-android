@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="year_title">Dein Zapp-Jahr</string>
+	<string name="year_of">Dein Zapp-Jahr %1$d</string>
+	<string name="year_card_text">Schau zurück auf %1$d</string>
+	<string name="year_too_little">Für ein Zapp-Jahr braucht es mindestens 3 Stunden. Bis dahin viel Spaß beim Schauen.</string>
+	<string name="year_hours">Deine Zeit</string>
+	<string name="year_hours_detail">Stunden im Jahr %1$d</string>
+	<string name="year_series">Deine Serie</string>
+	<string name="year_shows">Deine Top-Sendungen</string>
+	<string name="year_channel">Dein Sender</string>
+	<string name="year_genre">Dein Genre</string>
+	<string name="year_month">Dein stärkster Monat</string>
+	<string name="year_evening">Dein längster Abend</string>
+	<string name="year_viewer">Du bist</string>
+	<string name="year_titles_on_picture">Titel auf dem Bild</string>
+	<string name="year_previous">Zurück</string>
+	<string name="year_next">Weiter</string>
+	<string name="viewer_night_owl">Nachteule</string>
+	<string name="viewer_night_owl_text">Nach 22 Uhr wird es bei dir erst richtig gut.</string>
+	<string name="viewer_crime">Krimi-Nase</string>
+	<string name="viewer_crime_text">Kein Fall ist vor dir sicher.</string>
+	<string name="viewer_docs">Doku-Fan</string>
+	<string name="viewer_docs_text">Du willst wissen, wie die Welt funktioniert.</string>
+	<string name="viewer_comedy">Lachprofi</string>
+	<string name="viewer_comedy_text">Bei dir darf es gern lustig sein.</string>
+	<string name="viewer_films">Filmabend-Mensch</string>
+	<string name="viewer_films_text">Am liebsten eine Geschichte von Anfang bis Ende.</string>
+	<string name="viewer_marathon">Serienmarathon</string>
+	<string name="viewer_marathon_text">Eine Folge geht noch.</string>
+	<string name="viewer_explorer">Entdecker</string>
+	<string name="viewer_explorer_text">Du schaust quer durch alles.</string>
+</resources>

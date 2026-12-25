@@ -1,0 +1,9 @@
+# compiled ahead by the system, Compose and most other libraries bring their own list
+HSPLcom/yonn2222/zapp/**;->**(**)**
+Lcom/yonn2222/zapp/**;
+HSPLcoil3/**;->**(**)**
+Lcoil3/**;
+HSPLdev/chrisbanes/haze/**;->**(**)**
+Ldev/chrisbanes/haze/**;
+HSPLorg/koin/**;->**(**)**
+Lorg/koin/**;

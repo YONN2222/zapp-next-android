@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="search_prompt">Serien, Filme, Sendungen</string>
+	<string name="space">Leertaste</string>
+	<string name="delete_letter">Letzten Buchstaben löschen</string>
+	<string name="clear_text">Text löschen</string>
+	<string name="recent_searches">Letzte Suchen</string>
+	<string name="forget_search">„%s“ vergessen</string>
+	<string name="categories">Kategorien</string>
+	<string name="genres">Genres</string>
+	<string name="filter_all">Alle</string>
+	<string name="filter_videos">Videos</string>
+	<string name="no_results">Nichts gefunden für „%s“.</string>
+	<string name="no_results_without_query">Nichts gefunden.</string>
+	<string name="search_further">Weitersuchen</string>
+
+	<string name="filter">Filter</string>
+	<string name="filter_broadcasters">Sender</string>
+	<string name="filter_min">Mindestens</string>
+	<string name="filter_max">Höchstens</string>
+	<string name="filter_at_least">Mindestens %d Min.</string>
+	<string name="filter_at_most">Höchstens %d Min.</string>
+	<string name="filter_subtitles">Untertitel</string>
+	<string name="filter_with_subtitles">Nur mit Untertiteln</string>
+	<string name="filter_remove">Filter entfernen</string>
+	<string name="filter_none">Kein Filter</string>
+	<string name="filter_hint_search">Eine Länge gilt nur für Filme und Videos. Ob es Untertitel gibt, sagen in der Suche nur ARD und ZDF, die anderen fehlen dann.</string>
+
+	<string name="customize_search">Suche anpassen</string>
+	<string name="sort_order">Sortierung</string>
+	<string name="sort_hint">Sortiert wird, was schon geladen ist.</string>
+	<string name="sort_relevance">Relevanz</string>
+	<string name="sort_newest">Neueste zuerst</string>
+	<string name="sort_shortest">Kürzeste zuerst</string>
+	<string name="sort_longest">Längste zuerst</string>
+	<string name="standard_filter">Standardfilter</string>
+	<string name="remember_searches">Suchen merken</string>
+	<string name="forget_searches">Suchverlauf löschen</string>
+	<string name="forget_searches_question">Alle gespeicherten Suchen werden gelöscht.</string>
+	<string name="stop_remembering">Nicht mehr merken</string>
+	<string name="stop_remembering_question">Neue Suchen werden nicht mehr gemerkt und die bisherigen gelöscht.</string>
+	<string name="search_sections">Vor der Eingabe</string>
+	<string name="reset_search_question">Sortierung, Standardfilter und Bereiche der Suche zurücksetzen?</string>
+
+	<string name="save_as_row">Als Reihe speichern</string>
+	<string name="saved_as_row">Als Reihe gespeichert</string>
+	<string name="own_rows">Eigene Reihen</string>
+	<string name="own_row_name">Name der Reihe</string>
+	<string name="own_rows_full">Du hast schon 10 eigene Reihen.</string>
+	<string name="own_row_hint">Die Reihe erscheint auf der Startseite.</string>
+	<string name="save">Speichern</string>
+	<string name="delete_row">Reihe löschen</string>
+
+	<string name="classic_mode">Klassischer Modus</string>
+	<string name="classic_mode_summary">Ohne Startseite: nur Live, Suche und Meine Liste, wie im alten Zapp</string>
+	<string name="whole_mediathek_as_list">Ganze Mediathek als Liste</string>
+	<string name="classic_prompt">Mediathek durchsuchen</string>
+	<plurals name="searches_count">
+		<item quantity="one">%d Suche</item>
+		<item quantity="other">%d Suchen</item>
+	</plurals>
+	<plurals name="result_count">
+		<item quantity="one">%s Ergebnis</item>
+		<item quantity="other">%s Ergebnisse</item>
+	</plurals>
+	<string name="result_count_more">Mehr als %s Ergebnisse</string>
+	<string name="customize_classic">Klassischen Modus anpassen</string>
+	<string name="row_look">Zeilen</string>
+	<string name="look_compact">Kompakt</string>
+	<string name="look_normal">Normal</string>
+	<string name="look_with_picture">Mit Bild</string>
+	<string name="shown_facts">Angezeigte Angaben</string>
+	<string name="fact_channel">Sender</string>
+	<string name="fact_topic">Thema</string>
+	<string name="fact_date">Datum</string>
+	<string name="fact_duration">Dauer</string>
+	<string name="fact_description">Beschreibung</string>
+	<string name="tap_action">Beim Antippen</string>
+	<string name="tap_details">Details öffnen</string>
+	<string name="tap_play">Sofort abspielen</string>
+	<string name="reset_classic_question">Alle Einstellungen für den klassischen Modus zurücksetzen?</string>
+	<string name="share">Teilen</string>
+	<string name="share_link">Link teilen</string>
+	<string name="play_in_other_app">In anderer App abspielen</string>
+	<string name="show_website">Website öffnen</string>
+	<string name="with_subtitles">mit Untertiteln</string>
+	<string name="mark_watched">Als gesehen markieren</string>
+	<string name="mark_unwatched">Als ungesehen markieren</string>
+</resources>

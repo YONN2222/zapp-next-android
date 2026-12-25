@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="profiles">Profile</string>
+	<string name="who_is_watching">Wer schaut?</string>
+	<string name="my_profile">Mein Profil</string>
+	<string name="add_profile">Profil hinzufügen</string>
+	<string name="edit_profile">Profil bearbeiten</string>
+	<string name="switch_to_profile">Zu diesem Profil wechseln</string>
+	<string name="active_profile">Aktiv</string>
+	<string name="profile_name">Name</string>
+	<string name="ask_at_start">Beim Start fragen</string>
+	<string name="delete_profile">Löschen</string>
+	<string name="delete_profile_question">Profil „%s“ mit Liste, Fortschritt und Verlauf löschen?</string>
+	<string name="avatar_simple">Einfach</string>
+	<string name="avatar_characters">Figuren</string>
+	<string name="avatar_blue">Blau</string>
+	<string name="avatar_red">Rot</string>
+	<string name="avatar_green">Grün</string>
+	<string name="avatar_yellow">Gelb</string>
+	<string name="avatar_turquoise">Türkis</string>
+	<string name="avatar_orange">Orange</string>
+	<string name="avatar_white">Weiß</string>
+	<string name="avatar_black">Schwarz</string>
+	<string name="avatar_king">König</string>
+	<string name="avatar_dj">DJ</string>
+	<string name="avatar_detective">Detektiv</string>
+	<string name="avatar_astronaut">Astronaut</string>
+	<string name="avatar_monster">Monster</string>
+	<string name="avatar_night_owl">Nachteule</string>
+	<string name="avatar_popcorn">Popcorn</string>
+	<string name="avatar_pirate">Pirat</string>
+	<string name="avatar_elf">Wichtel</string>
+	<string name="avatar_gamer">Gamer</string>
+	<string name="avatar_summer">Sommer</string>
+	<string name="avatar_in_love">Verliebt</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="settings_more">Mehr</string>
+	<string name="backup_and_sync">Sicherung und Abgleich</string>
+	<string name="more">Mehr</string>
+	<string name="following">Du folgst</string>
+	<string name="delete_downloads_title">Alle Downloads löschen</string>
+	<string name="delete_downloads_message">Alle geladenen Videos werden von diesem Gerät gelöscht.</string>
+	<string name="delete_saved_title">Gemerkte Titel entfernen</string>
+	<string name="delete_saved_message">Alle gemerkten Titel werden aus Meine Liste entfernt.</string>
+</resources>

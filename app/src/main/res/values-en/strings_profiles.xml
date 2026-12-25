@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="profiles">Profiles</string>
+	<string name="who_is_watching">Who is watching?</string>
+	<string name="my_profile">My profile</string>
+	<string name="add_profile">Add profile</string>
+	<string name="edit_profile">Edit profile</string>
+	<string name="switch_to_profile">Switch to this profile</string>
+	<string name="active_profile">Active</string>
+	<string name="profile_name">Name</string>
+	<string name="ask_at_start">Ask at start</string>
+	<string name="delete_profile">Delete</string>
+	<string name="delete_profile_question">Delete profile \"%s\" with its list, progress and history?</string>
+	<string name="avatar_simple">Simple</string>
+	<string name="avatar_characters">Characters</string>
+	<string name="avatar_blue">Blue</string>
+	<string name="avatar_red">Red</string>
+	<string name="avatar_green">Green</string>
+	<string name="avatar_yellow">Yellow</string>
+	<string name="avatar_turquoise">Turquoise</string>
+	<string name="avatar_orange">Orange</string>
+	<string name="avatar_white">White</string>
+	<string name="avatar_black">Black</string>
+	<string name="avatar_king">King</string>
+	<string name="avatar_dj">DJ</string>
+	<string name="avatar_detective">Detective</string>
+	<string name="avatar_astronaut">Astronaut</string>
+	<string name="avatar_monster">Monster</string>
+	<string name="avatar_night_owl">Night owl</string>
+	<string name="avatar_popcorn">Popcorn</string>
+	<string name="avatar_pirate">Pirate</string>
+	<string name="avatar_elf">Elf</string>
+	<string name="avatar_gamer">Gamer</string>
+	<string name="avatar_summer">Summer</string>
+	<string name="avatar_in_love">In love</string>
+</resources>

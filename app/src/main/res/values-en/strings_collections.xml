@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="collections">Collections</string>
+	<string name="add_to_collection">Add to collection</string>
+	<string name="new_collection">New collection</string>
+	<string name="collection_name">Name of the collection</string>
+	<string name="collections_full">You already have 50 collections.</string>
+	<string name="collection_empty">Nothing in this collection yet.</string>
+	<string name="edit_collection">Edit collection</string>
+	<string name="delete_collection">Delete collection</string>
+	<string name="delete_collection_message">Other collections and your saved titles stay as they are.</string>
+	<string name="remove_from_collection">Remove from the collection</string>
+	<string name="collection_order_added">Recently added</string>
+	<string name="collection_order_title">Title</string>
+	<string name="collection_order_manual">By hand</string>
+	<string name="move_earlier">Move earlier</string>
+	<string name="move_later">Move later</string>
+	<string name="collections_on_home">Collections on home</string>
+	<plurals name="titles_count">
+		<item quantity="one">%d title</item>
+		<item quantity="other">%d titles</item>
+	</plurals>
+</resources>

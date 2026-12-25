@@ -1,24 +1,60 @@
-import org.jetbrains.kotlin.gradle.dsl.KotlinVersion
 
 plugins {
 	id 'com.android.application'
 	id 'com.google.devtools.ksp'
 	id 'com.mikepenz.aboutlibraries.plugin.android'
-	id 'androidx.navigation.safeargs.kotlin'
+
 	id 'org.jetbrains.kotlin.plugin.compose'
+}
+
+// an environment variable, or a Gradle property like -PZAPP_CAST=false for F-Droid
+def buildSetting = { name -> providers.environmentVariable(name).orElse(providers.gradleProperty(name)).getOrElse('') }
+
+// downloads are part of the app unless ZAPP_DOWNLOADS is set to false
+def downloadsSetting = buildSetting('ZAPP_DOWNLOADS')
+if (!(downloadsSetting in ['', 'true', 'false'])) {
+	throw new GradleException("ZAPP_DOWNLOADS must be true or false, but is '$downloadsSetting'.")
+}
+
+// casting needs a closed library of Google, ZAPP_CAST=false builds the app without it
+def castSetting = buildSetting('ZAPP_CAST')
+if (!(castSetting in ['', 'true', 'false'])) {
+	throw new GradleException("ZAPP_CAST must be true or false, but is '$castSetting'.")
+}
+def hasCast = castSetting != 'false'
+
+// only the release workflow has a key, without it the release build stays unsigned
+def keystoreFile = providers.environmentVariable('ANDROID_KEYSTORE_FILE').getOrElse('')
+
+// the app only counts its usage if both are set, see docs/bauen.md
+def analyticsUrl = buildSetting('ZAPP_ANALYTICS_URL')
+def analyticsId = buildSetting('ZAPP_ANALYTICS_ID')
+if (analyticsUrl.isEmpty() != analyticsId.isEmpty()) {
+	throw new GradleException('ZAPP_ANALYTICS_URL and ZAPP_ANALYTICS_ID must be set together.')
+}
+if (!analyticsUrl.isEmpty() && !(analyticsUrl ==~ 'https://[^\\s"]+[^\\s"/]')) {
+	throw new GradleException('ZAPP_ANALYTICS_URL must start with https:// and must not end with a slash.')
 }
 
 android {
 
 	defaultConfig {
-		applicationId "de.christinecoenen.code.zapp"
+		applicationId "com.yonn2222.zapp"
 		compileSdkVersion 37
-		minSdkVersion 26
+		minSdkVersion 23
 		targetSdkVersion 37
-		versionCode 79
-		versionName "9.2.0"
-		testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+		versionCode 1
+		versionName "2.0.0"
+
 		resourceConfigurations += ['de', 'en']
+		buildConfigField 'boolean', 'DOWNLOADS_ENABLED', downloadsSetting == 'false' ? 'false' : 'true'
+		buildConfigField 'String', 'ANALYTICS_URL', "\"$analyticsUrl\""
+		buildConfigField 'String', 'ANALYTICS_ID', "\"$analyticsId\""
+	}
+
+	sourceSets {
+		main.kotlin.directories.add(hasCast ? 'src/cast/java' : 'src/noCast/java')
+		if (hasCast) test.kotlin.directories.add('src/testCast/java')
 	}
 
 	compileOptions {
@@ -28,15 +64,29 @@ android {
 
 	kotlin {
 		compilerOptions {
-			languageVersion = KotlinVersion.KOTLIN_2_0
 			freeCompilerArgs.add('-opt-in=kotlin.RequiresOptIn')
 		}
 	}
 
 	buildFeatures {
-		viewBinding = true
+
 		buildConfig = true
 		compose = true
+	}
+
+	signingConfigs {
+		if (keystoreFile) {
+			release {
+				storeFile file(keystoreFile)
+				storePassword System.getenv('ANDROID_KEYSTORE_PASSWORD')
+				keyAlias System.getenv('ANDROID_KEY_ALIAS')
+				keyPassword System.getenv('ANDROID_KEY_PASSWORD')
+				// Android 6 only knows the first version, newer ones are safer
+				enableV1Signing true
+				enableV2Signing true
+				enableV3Signing true
+			}
+		}
 	}
 
 	buildTypes {
@@ -53,6 +103,7 @@ android {
 			applicationIdSuffix '.beta'
 		}
 		release {
+			signingConfig = keystoreFile ? signingConfigs.release : null
 			shrinkResources = true
 			minifyEnabled true
 			proguardFiles getDefaultProguardFile(
@@ -82,7 +133,7 @@ android {
 			}
 		}
 	}
-	namespace = 'de.christinecoenen.code.zapp'
+	namespace = 'com.yonn2222.zapp'
 }
 
 ksp {
@@ -90,32 +141,12 @@ ksp {
 }
 
 dependencies {
-	implementation fileTree(include: ['*.jar'], dir: 'libs')
-
-	def fragment_version = '1.9.1'
-
 	// kotlin
 	implementation 'androidx.core:core-ktx:1.19.1'
 
 	// tests
 	def androix_test_version = '1.7.0'
 
-	// device tests
-	def espresso_version = '3.7.0'
-	debugImplementation "androidx.fragment:fragment-testing:$fragment_version"
-	androidTestImplementation "androidx.test:core-ktx:$androix_test_version"
-	androidTestImplementation "androidx.test:core-ktx:$androix_test_version"
-	androidTestImplementation 'androidx.test.ext:junit-ktx:1.3.0'
-	androidTestImplementation 'androidx.test:runner:1.7.0'
-	androidTestImplementation 'androidx.test:rules:1.7.0'
-	androidTestImplementation("androidx.test.espresso:espresso-core:$espresso_version") {
-		exclude group: 'org.checkerframework', module: 'checker'
-	}
-	androidTestImplementation("androidx.test.espresso:espresso-contrib:$espresso_version") {
-		exclude group: 'org.checkerframework', module: 'checker'
-	}
-
-	// unit tests
 	testImplementation 'junit:junit:4.13.2'
 	testImplementation "androidx.test:core-ktx:$androix_test_version"
 	testImplementation 'org.robolectric:robolectric:4.17'
@@ -123,50 +154,43 @@ dependencies {
 	testImplementation 'org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0'
 
 	// support
-	implementation "androidx.fragment:fragment-ktx:$fragment_version"
 	implementation 'androidx.activity:activity-ktx:1.13.0'
 	implementation 'androidx.appcompat:appcompat:1.8.0'
-	implementation 'com.google.android.material:material:1.14.0'
-	implementation "androidx.swiperefreshlayout:swiperefreshlayout:1.2.0"
-	implementation 'androidx.cardview:cardview:1.0.0'
 	implementation 'androidx.annotation:annotation:1.11.0'
-	implementation 'androidx.recyclerview:recyclerview:1.4.0'
 	implementation 'androidx.preference:preference-ktx:1.2.1'
-	implementation "androidx.paging:paging-runtime-ktx:3.5.3"
 
 	def lifecycle_version = "2.11.0"
 	implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycle_version"
 	implementation "androidx.lifecycle:lifecycle-service:$lifecycle_version"
 
-	implementation "androidx.navigation:navigation-fragment-ktx:$nav_version"
-	implementation "androidx.navigation:navigation-ui-ktx:$nav_version"
-
 	// room database
 	def room_version = "2.8.5"
 	implementation "androidx.room:room-runtime:$room_version"
-	implementation "androidx.room:room-paging:$room_version"
+
 	ksp "androidx.room:room-compiler:$room_version"
 	implementation "androidx.room:room-ktx:$room_version"
 
 	// helper
 	implementation 'com.google.code.gson:gson:2.15.0'
 
-	// sortable list
-	implementation 'com.github.woxthebox:draglistview:1.7.3'
-
 	// markdown
 	implementation 'io.noties.markwon:core:4.6.2'
 
 	// work manager
-	def work_version = "2.12.0"
+	// 2.12 needs api level 24
+	def work_version = "2.11.2"
 	implementation "androidx.work:work-runtime-ktx:$work_version"
+	testImplementation "androidx.work:work-testing:$work_version"
 
 	// exo player
 	def media3_version = "1.11.1"
 	implementation "androidx.media3:media3-exoplayer:$media3_version"
 	implementation "androidx.media3:media3-exoplayer-hls:$media3_version"
 	implementation "androidx.media3:media3-ui:$media3_version"
-	implementation "androidx.media3:media3-ui-leanback:$media3_version"
+
+	if (hasCast) {
+		implementation "androidx.media3:media3-cast:$media3_version"
+	}
 	implementation "androidx.media3:media3-session:$media3_version"
 	implementation "androidx.media3:media3-datasource-okhttp:$media3_version"
 
@@ -174,17 +198,10 @@ dependencies {
 	def retrofit_version = '3.0.0'
 	implementation "com.squareup.retrofit2:retrofit:$retrofit_version"
 	implementation "com.squareup.retrofit2:converter-gson:$retrofit_version"
-
-	// ACRA crash reporting
-	def acra_version = '5.14.2'
-	implementation "ch.acra:acra-mail:$acra_version"
-	implementation "ch.acra:acra-dialog:$acra_version"
+	implementation 'com.squareup.okhttp3:okhttp-tls:4.12.0'
 
 	// timber logging
 	implementation 'com.jakewharton.timber:timber:5.0.1'
-
-	// phoenix process restart
-	implementation 'com.jakewharton:process-phoenix:3.0.0'
 
 	// joda time
 	implementation 'joda-time:joda-time:2.15.1'
@@ -192,26 +209,36 @@ dependencies {
 	// about libraries view
 	implementation "com.mikepenz:aboutlibraries-core:$about_libraries_version"
 	implementation "com.mikepenz:aboutlibraries-compose-core:$about_libraries_version"
-	implementation "com.mikepenz:aboutlibraries-compose-m3:$about_libraries_version"
 
 	// koin dependency injection
 	def koin_version = '4.2.2'
 	implementation "io.insert-koin:koin-android:$koin_version"
-	androidTestImplementation "io.insert-koin:koin-test:$koin_version"
+
 	testImplementation "io.insert-koin:koin-test:$koin_version"
 
-	// android tv
-	implementation 'androidx.leanback:leanback:1.2.0'
-	implementation "androidx.leanback:leanback-tab:1.1.0"
-	implementation "androidx.leanback:leanback-preference:1.2.0"
-
 	// compose
-	def compose_material3_adaptive_version = '1.2.0'
-	implementation "androidx.compose.material3.adaptive:adaptive:$compose_material3_adaptive_version"
-	implementation "androidx.compose.material3.adaptive:adaptive-layout:$compose_material3_adaptive_version"
+	// 1.13 needs api level 24
+	def compose_version = '1.12.1'
+	implementation "androidx.compose.ui:ui:$compose_version"
+	implementation "androidx.compose.foundation:foundation:$compose_version"
+	implementation "androidx.compose.ui:ui-tooling-preview:$compose_version"
+	debugImplementation "androidx.compose.ui:ui-tooling:$compose_version"
+	testImplementation "androidx.compose.ui:ui-test-junit4:$compose_version"
+	implementation 'androidx.activity:activity-compose:1.13.0'
+	implementation "androidx.lifecycle:lifecycle-runtime-compose:$lifecycle_version"
+	implementation "androidx.navigation:navigation-compose:$nav_version"
+	implementation "io.insert-koin:koin-androidx-compose:$koin_version"
 
-	def compose_material3_version = '1.4.0'
-	implementation "androidx.compose.material3:material3:$compose_material3_version"
-	implementation 'androidx.compose.ui:ui-tooling-preview'
-	debugImplementation 'androidx.compose.ui:ui-tooling'
+	// glass blur, 2.3 needs api level 24
+	def haze_version = '2.2.0'
+	implementation "dev.chrisbanes.haze:haze:$haze_version"
+	implementation "dev.chrisbanes.haze:haze-blur:$haze_version"
+
+	// images, 3.7 needs api level 24
+	def coil_version = '3.6.3'
+	implementation "io.coil-kt.coil3:coil-compose:$coil_version"
+	implementation "io.coil-kt.coil3:coil-network-okhttp:$coil_version"
+
+	// 1.5 needs api level 24
+	implementation 'androidx.compose.material3:material3:1.4.0'
 }

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="player_close">Player schließen</string>
+	<string name="player_more">Mehr</string>
+	<string name="player_picture_in_picture">Bild im Bild</string>
+	<string name="player_pause">Pause</string>
+	<plurals name="player_skip_back">
+		<item quantity="one">%d Sekunde zurück</item>
+		<item quantity="other">%d Sekunden zurück</item>
+	</plurals>
+	<plurals name="player_skip_forward">
+		<item quantity="one">%d Sekunde vor</item>
+		<item quantity="other">%d Sekunden vor</item>
+	</plurals>
+	<string name="player_previous_channel">Vorheriger Sender</string>
+	<string name="player_next_channel">Nächster Sender</string>
+	<string name="player_position">Position</string>
+	<string name="player_position_of">%1$s von %2$s</string>
+	<string name="player_language_button">Sprache</string>
+	<string name="player_languages_none">Dieses Video gibt es nur in einer Fassung und ohne Untertitel.</string>
+	<string name="player_timer_button">Timer</string>
+	<string name="player_program">Programm-Informationen</string>
+	<string name="player_background">Im Hintergrund abspielen</string>
+	<string name="player_other_app">In anderer App öffnen</string>
+	<string name="sleep_timer_hint">Die Wiedergabe pausiert nach dieser Zeit.</string>
+	<string name="sleep_timer_minutes">%s Min.</string>
+	<string name="next_episode">Nächste Folge</string>
+	<string name="next_episode_in">Nächste Folge in %d s</string>
+	<string name="mobile_data_title">Du nutzt mobile Daten</string>
+	<string name="mobile_data_message">Videos verbrauchen viel Datenvolumen. Wie möchtest du weitermachen?</string>
+	<string name="mobile_data_once">Einmal abspielen</string>
+	<string name="mobile_data_always">Immer abspielen</string>
+	<string name="mobile_data_wifi_only">Nur im WLAN</string>
+	<string name="player_cast">Auf dem Fernseher abspielen</string>
+	<string name="cast_search">Suche nach Geräten im WLAN</string>
+	<string name="cast_privacy">Das Übertragen nutzt Google Cast. Google erhält dabei Nutzungsdaten.</string>
+	<string name="cast_connecting">Verbindung zu %s</string>
+	<string name="cast_playing_on">Läuft auf %s</string>
+	<string name="cast_stop">Übertragung beenden</string>
+</resources>

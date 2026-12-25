@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="backup">Backup</string>
+	<string name="backup_description">One file with saved titles, progress, history, own rows and settings. Zapp Next on the iPhone reads it too. Downloads are not included.</string>
+	<string name="all_profiles">All</string>
+	<string name="backup_only_sync">This TV has no app for files. Your lists and your history get here by syncing over your own cloud.</string>
+	<string name="backup_save">Save backup</string>
+	<string name="backup_load">Load backup</string>
+	<string name="backup_add">Add</string>
+	<string name="backup_new_profile">Is added as a new profile.</string>
+	<string name="backup_known_profile">Is merged with the profile on this device.</string>
+	<string name="backup_numbers">New: %1$d saved, %2$d started, %3$d in the history</string>
+	<string name="backup_loaded">The backup was loaded.</string>
+	<string name="backup_not_saved">The file could not be saved.</string>
+	<string name="backup_broken">This is no backup of Zapp Next, or the file is damaged.</string>
+	<string name="backup_newer">The backup comes from a newer version. Update the app first.</string>
+	<string name="backup_too_many_profiles">That many profiles do not fit on this device. Nothing was changed.</string>
+	<string name="backup_no_file_app">This device has no app for files.</string>
+</resources>

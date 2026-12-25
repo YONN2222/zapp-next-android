@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="settings">Settings</string>
+	<string name="reset_page_question">Reset everything on this page?</string>
+
+	<string name="general">General</string>
+	<string name="start_page">Start with</string>
+	<string name="last_opened">Last opened</string>
+	<string name="language_tag">en</string>
+	<string name="app_language">App language</string>
+	<string name="bottom_bar">Bottom bar</string>
+
+	<string name="broadcasters">Broadcasters</string>
+	<string name="channel_off_everywhere">The channel disappears everywhere in the app.</string>
+	<string name="all_channels_off">All channels are switched off here.</string>
+	<string name="move_entry_up">Move %s up</string>
+
+	<string name="appearance">Appearance</string>
+	<string name="card_size">Cover size</string>
+	<string name="size_small">Small</string>
+	<string name="size_normal">Normal</string>
+	<string name="size_large">Large</string>
+	<string name="card_titles">Titles below covers</string>
+	<string name="glass_look">Glass</string>
+	<string name="glass_clear">Clear</string>
+	<string name="glass_normal">Normal</string>
+	<string name="glass_solid">Solid</string>
+
+	<string name="live_view">View</string>
+	<string name="view_cards">Cards</string>
+	<string name="view_list">List</string>
+	<string name="first_filter">Show first</string>
+	<string name="live_filter_all">All</string>
+	<string name="live_filter_favorites">Favourites</string>
+	<string name="live_filter_regional">Regional</string>
+	<string name="live_filter_kids">Kids</string>
+	<string name="channel_shortcuts">Channels on the app icon</string>
+	<string name="channel_shortcuts_summary">Hold the Zapp Next icon to open these channels. At most 4.</string>
+
+	<string name="playback">Playback</string>
+	<string name="skip_length">Skip length</string>
+	<plurals name="seconds">
+		<item quantity="one">%d second</item>
+		<item quantity="other">%d seconds</item>
+	</plurals>
+	<string name="next_episode_auto">Next episode by itself</string>
+	<string name="preferred_audio">Preferred audio</string>
+	<string name="picture_quality">Picture quality</string>
+	<string name="audio_german">German</string>
+	<string name="audio_original">Original version</string>
+	<string name="preferred_subtitles">Subtitles</string>
+	<string name="subtitles_automatic">Automatic</string>
+	<string name="subtitles_always">Always on</string>
+	<string name="subtitles_never">Off</string>
+	<string name="quality_wifi">Quality on Wi-Fi</string>
+	<string name="quality_mobile">Quality on mobile data</string>
+	<string name="quality_low">Low</string>
+	<string name="quality_medium">Medium</string>
+	<string name="quality_high">High</string>
+	<string name="quality_ask">Ask</string>
+	<string name="locks_landscape">Always play videos in landscape</string>
+	<string name="pip_on_back">Picture in picture when leaving</string>
+	<string name="pip_on_back_summary">The video continues in a small window.</string>
+
+	<string name="storage">Storage</string>
+	<string name="downloads_only_wifi">Downloads only on Wi-Fi</string>
+	<string name="downloads_sd_card">Downloads to SD card</string>
+	<string name="downloads_sd_card_summary">Only if there is a card in the device.</string>
+	<string name="clear_cache">Clear cache</string>
+	<string name="clear_cache_question">Pictures and lists are loaded again when they are needed. Downloads, progress, your list and settings stay.</string>
+	<string name="reset_progress">Reset progress</string>
+	<string name="reset_progress_question">Zapp Next forgets how far you have watched every video. Downloads stay.</string>
+
+	<string name="about">About Zapp Next</string>
+	<string name="about_slogan">Every German public broadcaster. One app.</string>
+	<string name="about_description">ARD, ZDF, ARTE and more in one app. Free, no ads, no account.</string>
+	<string name="about_independent">Zapp Next is an independent fork of Zapp and not an app of the broadcasters.</string>
+	<string name="about_version">Version</string>
+	<string name="about_changes">What is new</string>
+	<string name="about_questions">Questions and answers</string>
+	<string name="about_licences">Licences</string>
+	<string name="about_source">Source code</string>
+	<string name="about_original">The original Zapp</string>
+	<string name="about_original_summary">By Christine Coenen and many helpers, part of MediathekView</string>
+	<string name="about_project">MediathekView</string>
+	<string name="about_project_summary">Provides the list of all videos</string>
+	<string name="open_website">Open website</string>
+</resources>

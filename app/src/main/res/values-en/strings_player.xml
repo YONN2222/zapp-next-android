@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="player_close">Close player</string>
+	<string name="player_more">More</string>
+	<string name="player_picture_in_picture">Picture in picture</string>
+	<string name="player_pause">Pause</string>
+	<plurals name="player_skip_back">
+		<item quantity="one">Back %d second</item>
+		<item quantity="other">Back %d seconds</item>
+	</plurals>
+	<plurals name="player_skip_forward">
+		<item quantity="one">Forward %d second</item>
+		<item quantity="other">Forward %d seconds</item>
+	</plurals>
+	<string name="player_previous_channel">Previous channel</string>
+	<string name="player_next_channel">Next channel</string>
+	<string name="player_position">Position</string>
+	<string name="player_position_of">%1$s of %2$s</string>
+	<string name="player_language_button">Language</string>
+	<string name="player_languages_none">This video only has one version and no subtitles.</string>
+	<string name="player_timer_button">Timer</string>
+	<string name="player_program">Programme information</string>
+	<string name="player_background">Play in the background</string>
+	<string name="player_other_app">Open in another app</string>
+	<string name="sleep_timer_hint">Playback pauses after this time.</string>
+	<string name="sleep_timer_minutes">%s min</string>
+	<string name="next_episode">Next episode</string>
+	<string name="next_episode_in">Next episode in %d s</string>
+	<string name="mobile_data_title">You are using mobile data</string>
+	<string name="mobile_data_message">Videos use a lot of data. How do you want to continue?</string>
+	<string name="mobile_data_once">Play once</string>
+	<string name="mobile_data_always">Always play</string>
+	<string name="mobile_data_wifi_only">Wi-Fi only</string>
+	<string name="player_cast">Play on TV</string>
+	<string name="cast_search">Looking for devices on your Wi-Fi</string>
+	<string name="cast_privacy">Casting uses Google Cast, which sends usage data to Google.</string>
+	<string name="cast_connecting">Connecting to %s</string>
+	<string name="cast_playing_on">Playing on %s</string>
+	<string name="cast_stop">Stop casting</string>
+</resources>

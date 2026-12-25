@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="collections">Sammlungen</string>
+	<string name="add_to_collection">Zu Sammlung hinzufügen</string>
+	<string name="new_collection">Neue Sammlung</string>
+	<string name="collection_name">Name der Sammlung</string>
+	<string name="collections_full">Du hast schon 50 Sammlungen.</string>
+	<string name="collection_empty">Noch nichts in dieser Sammlung.</string>
+	<string name="edit_collection">Sammlung bearbeiten</string>
+	<string name="delete_collection">Sammlung löschen</string>
+	<string name="delete_collection_message">Andere Sammlungen und Gemerkt bleiben, wie sie sind.</string>
+	<string name="remove_from_collection">Aus der Sammlung entfernen</string>
+	<string name="collection_order_added">Zuletzt hinzugefügt</string>
+	<string name="collection_order_title">Titel</string>
+	<string name="collection_order_manual">Von Hand</string>
+	<string name="move_earlier">Nach vorne</string>
+	<string name="move_later">Nach hinten</string>
+	<string name="collections_on_home">Sammlungen auf der Startseite</string>
+	<plurals name="titles_count">
+		<item quantity="one">%d Titel</item>
+		<item quantity="other">%d Titel</item>
+	</plurals>
+</resources>

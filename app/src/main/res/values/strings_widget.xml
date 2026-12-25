@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="widget_continue_text">Geht dort weiter, wo du aufgehört hast.</string>
+	<string name="widget_live_text">Was auf deinen ersten Sendern läuft.</string>
+	<string name="widget_nothing_started">Hier geht es weiter, sobald du etwas angefangen hast.</string>
+	<string name="widget_no_channels">Keine Sender ausgewählt.</string>
+</resources>

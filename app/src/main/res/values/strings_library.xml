@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="saved">Gemerkt</string>
+	<string name="downloads">Downloads</string>
+	<string name="continue_watching_empty">Was du anfängst, kannst du hier weiterschauen.</string>
+	<string name="my_list_empty">Tippe bei einer Sendung auf Merken, dann findest du sie hier wieder.</string>
+	<string name="downloads_empty">Tippe bei einem Video auf Download, dann kannst du es hier ohne Internet ansehen.</string>
+	<string name="more_actions">Weitere Aktionen</string>
+	<string name="show_details">Details anzeigen</string>
+	<string name="remove_from_continue_watching">Aus Weiterschauen entfernen</string>
+	<string name="remove_from_my_list">Aus der Liste entfernen</string>
+
+	<string name="download">Download</string>
+	<string name="downloaded">Heruntergeladen</string>
+	<string name="download_percent">%d %% geladen</string>
+	<string name="download_paused">Pausiert bei %d %%</string>
+	<string name="download_waiting_wifi">Wartet auf WLAN</string>
+	<string name="download_waiting_internet">Wartet auf Internet</string>
+	<string name="download_waiting_space">Wartet auf freien Speicher</string>
+	<string name="download_file_missing">Datei fehlt</string>
+	<string name="download_again">Erneut laden</string>
+	<string name="download_remove">Entfernen</string>
+	<string name="download_failed">Download fehlgeschlagen</string>
+	<string name="download_choose_quality">Qualität wählen</string>
+	<string name="download_pause">Pausieren</string>
+	<string name="download_resume">Fortsetzen</string>
+	<string name="download_cancel">Download abbrechen</string>
+	<string name="download_delete">Download löschen</string>
+	<string name="download_delete_question">Das Video wird von diesem Gerät gelöscht.</string>
+	<string name="download_error_title">Download nicht möglich</string>
+	<string name="download_not_offered">Dieses Video bietet der Sender nicht zum Herunterladen an.</string>
+	<string name="download_not_started">Der Download lässt sich gerade nicht starten.</string>
+	<string name="download_error_blocked">Der Sender gibt das Video gerade nicht frei.</string>
+	<string name="download_error_gone">Der Sender bietet das Video nicht mehr an.</string>
+	<string name="download_error_storage">Das Video konnte nicht gespeichert werden.</string>
+	<string name="download_error_connection">Die Verbindung zum Sender ist abgebrochen.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- for Android 9 to 11, newer versions use data_extraction_rules.xml -->
+<full-backup-content>
+	<include
+		domain="sharedpref"
+		path="." />
+	<exclude
+		domain="sharedpref"
+		path="kids_pin.xml" />
+	<exclude
+		domain="sharedpref"
+		path="sync.xml" />
+	<include
+		domain="database"
+		path="."
+		requireFlags="deviceToDeviceTransfer" />
+</full-backup-content>

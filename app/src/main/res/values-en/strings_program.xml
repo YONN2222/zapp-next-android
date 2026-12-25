@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="program">TV guide</string>
+	<string name="today">Today</string>
+	<string name="tomorrow">Tomorrow</string>
+	<string name="program_now">Now, since %s</string>
+	<string name="program_show_facts">%1$s, %2$s – %3$s, %4$s</string>
+	<string name="watch_live">Watch live</string>
+
+	<string name="reminder_add">Remind me</string>
+	<string name="reminder_remove">Delete reminder</string>
+	<string name="reminder_set">Reminder is on</string>
+	<string name="reminder_hint">You get a notification about 5 minutes before.</string>
+	<string name="reminder_text">At %1$s on %2$s</string>
+	<string name="notification_channel_name_reminders">Reminders of shows</string>
+
+	<string name="follow_series">Follow series</string>
+	<string name="series_followed">You follow this series</string>
+	<string name="follow_series_hint">Zapp Next looks for new episodes several times a day and sends you a notification. It can come a little late, and never at night.</string>
+	<string name="new_episode">New episode: %s</string>
+	<plurals name="new_episodes">
+		<item quantity="one">%d new episode</item>
+		<item quantity="other">%d new episodes</item>
+	</plurals>
+	<string name="notification_channel_name_new_episodes">New episodes</string>
+
+	<string name="notifications">Notifications</string>
+	<string name="notifications_off">Switched off. You only see reminders, new episodes and videos that end soon in the app.</string>
+	<string name="notifications_off_hint">Notifications are switched off for Zapp Next.</string>
+	<string name="notifications_open_settings">Open settings</string>
+</resources>

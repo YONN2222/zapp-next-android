@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="widget_continue_text">Goes on where you stopped.</string>
+	<string name="widget_live_text">What is on your first channels.</string>
+	<string name="widget_nothing_started">Goes on here as soon as you have started something.</string>
+	<string name="widget_no_channels">No channels selected.</string>
+</resources>

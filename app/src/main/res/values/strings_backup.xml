@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="backup">Sicherung</string>
+	<string name="backup_description">Eine Datei mit gemerkten Titeln, Fortschritt, Verlauf, eigenen Reihen und Einstellungen. Zapp Next auf dem iPhone liest sie auch. Downloads sind nicht dabei.</string>
+	<string name="all_profiles">Alle</string>
+	<string name="backup_only_sync">Auf diesem Fernseher gibt es keine App für Dateien. Deine Listen und dein Verlauf kommen mit dem Abgleich über deine eigene Cloud hierher.</string>
+	<string name="backup_save">Sicherung speichern</string>
+	<string name="backup_load">Sicherung laden</string>
+	<string name="backup_add">Hinzufügen</string>
+	<string name="backup_new_profile">Wird als neues Profil angelegt.</string>
+	<string name="backup_known_profile">Wird mit dem Profil auf diesem Gerät zusammengelegt.</string>
+	<string name="backup_numbers">Neu: %1$d gemerkt, %2$d angefangen, %3$d im Verlauf</string>
+	<string name="backup_loaded">Die Sicherung wurde geladen.</string>
+	<string name="backup_not_saved">Die Datei konnte nicht gespeichert werden.</string>
+	<string name="backup_broken">Das ist keine Sicherung von Zapp Next, oder die Datei ist beschädigt.</string>
+	<string name="backup_newer">Die Sicherung kommt aus einer neueren Version. Aktualisiere zuerst die App.</string>
+	<string name="backup_too_many_profiles">So viele Profile passen nicht auf dieses Gerät. Es wurde nichts geändert.</string>
+	<string name="backup_no_file_app">Auf diesem Gerät gibt es keine App für Dateien.</string>
+</resources>

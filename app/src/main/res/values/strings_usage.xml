@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="usage_numbers">Anonyme Nutzungszahlen</string>
+	<string name="usage_question">Nutzungszahlen erlauben?</string>
+	<string name="usage_question_text">Zapp Next zählt dann anonym, welche Bereiche genutzt werden. Das zeigt, was gebraucht wird. Du kannst es jederzeit in den Einstellungen unter Mehr ändern.</string>
+	<string name="usage_details">Was wird gesendet?</string>
+	<string name="usage_allow">Erlauben</string>
+	<string name="usage_refuse">Nicht erlauben</string>
+	<string name="usage_sent">Gesendet werden der Start der App, die Art der geöffneten Seite (zum Beispiel Suche), ob du Downloads, die Schlummerfunktion oder eigene Reihen nutzt, die Version von App und Android, die Art des Geräts und die Sprache.</string>
+	<string name="usage_never_sent">Nie gesendet werden Titel, Sender, Suchtexte, dein Verlauf oder eine Kennung von dir oder deinem Gerät.</string>
+	<string name="usage_server">Wie bei jeder Website sieht der Server deine IP-Adresse. Er bestimmt daraus den ungefähren Ort und eine Kennung, die sich jeden Monat ändert. Die Adresse selbst speichert er nicht in den Zahlen.</string>
+</resources>

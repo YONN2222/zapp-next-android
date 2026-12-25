@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="kids_profile">Kids profile</string>
+	<string name="kids_profile_description">Shows only content for children. Leaving it needs the PIN.</string>
+	<string name="pin_enter">Enter PIN</string>
+	<string name="pin_create">Choose a PIN with 4 digits.</string>
+	<string name="pin_repeat">Enter the PIN once more.</string>
+	<string name="pin_different">The two PINs are different. Choose it once more.</string>
+	<string name="pin_needed">To leave the kids profile.</string>
+	<string name="pin_wrong">Wrong PIN. Try again.</string>
+	<string name="pin_blocked">Too many wrong tries. Wait %d more seconds.</string>
+	<string name="pin_forgotten">Forgot the PIN? Then only deleting the app with its data helps.</string>
+	<string name="pin_change">Change PIN</string>
+	<string name="pin_not_saved">The PIN could not be saved.</string>
+	<string name="pin_digits">%d of 4 digits</string>
+	<string name="pin_delete_digit">Delete</string>
+</resources>

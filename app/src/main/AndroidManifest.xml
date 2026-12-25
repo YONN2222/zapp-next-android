@@ -5,6 +5,8 @@
 	<uses-permission android:name="android.permission.INTERNET" />
 	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 	<uses-permission android:name="android.permission.WAKE_LOCK" />
+	<uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+	<uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
 	<uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
 	<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 	<uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
@@ -18,8 +20,15 @@
 		android:name="android.software.leanback"
 		android:required="false" />
 
+	<queries>
+		<intent>
+			<action android:name="android.intent.action.CREATE_DOCUMENT" />
+			<data android:mimeType="application/json" />
+		</intent>
+	</queries>
+
 	<application
-		android:name=".app.ZappApplication"
+		android:name=".ZappApplication"
 		android:allowBackup="true"
 		android:banner="@mipmap/ic_banner"
 		android:dataExtractionRules="@xml/data_extraction_rules"
@@ -30,7 +39,7 @@
 		android:localeConfig="@xml/locales_config"
 		android:resizeableActivity="true"
 		android:supportsRtl="false"
-		android:theme="@style/AppTheme"
+		android:theme="@style/KinoWindowTheme"
 		android:usesCleartextTraffic="true"
 		tools:ignore="GoogleAppIndexingWarning,UnusedAttribute">
 
@@ -42,62 +51,22 @@
 			android:name="android.content.MEDIA_CAPABILITIES"
 			android:resource="@xml/media_capabilities" />
 
-		<activity
-			android:name=".tv.main.MainActivity"
-			android:exported="true"
-			android:theme="@style/LeanbackAppTheme">
-			<intent-filter>
-				<action android:name="android.intent.action.MAIN" />
-
-				<category android:name="android.intent.category.LEANBACK_LAUNCHER" />
-			</intent-filter>
-		</activity>
 
 		<activity
-			android:name=".tv.player.PlayerActivity"
-			android:theme="@style/LeanbackAppTheme" />
-
-		<activity
-			android:name=".tv.error.ErrorActivity"
-			android:theme="@style/LeanbackAppTheme" />
-
-		<activity
-			android:name=".tv.settings.SettingsActivity"
-			android:theme="@style/LeanbackAppTheme.Transparent" />
-
-		<activity
-			android:name=".tv.faq.FaqActivity"
-			android:theme="@style/LeanbackAppTheme" />
-
-		<activity
-			android:name=".tv.changelog.ChangelogActivity"
-			android:theme="@style/LeanbackAppTheme" />
-
-		<activity
-			android:name=".tv.error.CrashActivity"
-			android:excludeFromRecents="true"
-			android:finishOnTaskLaunch="true"
-			android:launchMode="singleInstance"
-			android:process=":acra"
-			android:theme="@style/LeanbackAppTheme" />
-
-		<activity
-			android:name=".app.main.MainActivity"
+			android:name=".ui.main.MainActivity"
 			android:exported="true"
 			android:launchMode="singleTop"
-			android:theme="@style/AppTheme.NoActionBar"
 			android:windowSoftInputMode="adjustNothing">
 			<intent-filter>
 				<action android:name="android.intent.action.MAIN" />
 
 				<category android:name="android.intent.category.LAUNCHER" />
-			</intent-filter>
-			<intent-filter>
-				<action android:name="android.intent.action.MAIN" />
+				<category android:name="android.intent.category.LEANBACK_LAUNCHER" />
 			</intent-filter>
 		</activity>
+
 		<activity
-			android:name=".app.livestream.ui.detail.ChannelPlayerActivity"
+			android:name=".player.PlayerActivity"
 			android:autoRemoveFromRecents="true"
 			android:configChanges="keyboard|keyboardHidden|navigation|screenSize|smallestScreenSize|screenLayout|orientation"
 			android:excludeFromRecents="true"
@@ -105,22 +74,10 @@
 			android:noHistory="true"
 			android:resizeableActivity="true"
 			android:supportsPictureInPicture="true"
-			android:taskAffinity=".YourVideoPlayerActivityTask"
-			android:theme="@style/FullscreenTheme" />
-		<activity
-			android:name=".app.mediathek.ui.detail.player.MediathekPlayerActivity"
-			android:autoRemoveFromRecents="true"
-			android:configChanges="keyboard|keyboardHidden|navigation|screenSize|smallestScreenSize|screenLayout|orientation"
-			android:excludeFromRecents="true"
-			android:launchMode="singleTask"
-			android:noHistory="true"
-			android:resizeableActivity="true"
-			android:supportsPictureInPicture="true"
-			android:taskAffinity=".YourVideoPlayerActivityTask"
-			android:theme="@style/FullscreenTheme" />
+			android:taskAffinity=".YourVideoPlayerActivityTask" />
 
 		<service
-			android:name=".app.player.BackgroundPlayerService"
+			android:name=".player.BackgroundPlayerService"
 			android:exported="false"
 			android:foregroundServiceType="mediaPlayback" />
 
@@ -138,12 +95,54 @@
 			android:foregroundServiceType="dataSync"
 			tools:node="merge" />
 
+		<provider
+			android:name="androidx.core.content.FileProvider"
+			android:authorities="${applicationId}.share"
+			android:exported="false"
+			android:grantUriPermissions="true">
+			<meta-data
+				android:name="android.support.FILE_PROVIDER_PATHS"
+				android:resource="@xml/shared_files" />
+		</provider>
+
 		<receiver
-			android:name=".app.mediathek.controller.downloads.RetryDownloadBroadcastReceiver"
+			android:name=".download.RetryDownloadBroadcastReceiver"
 			android:exported="false" />
 
 		<receiver
-			android:name=".utils.system.PackageUpdateReceiver"
+			android:name=".data.reminders.ReminderReceiver"
+			android:exported="false">
+			<intent-filter>
+				<action android:name="android.intent.action.BOOT_COMPLETED" />
+			</intent-filter>
+		</receiver>
+
+		<receiver
+			android:name=".widget.ContinueWidget"
+			android:exported="false"
+			android:label="@string/continue_watching">
+			<intent-filter>
+				<action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+			</intent-filter>
+			<meta-data
+				android:name="android.appwidget.provider"
+				android:resource="@xml/widget_continue" />
+		</receiver>
+
+		<receiver
+			android:name=".widget.LiveWidget"
+			android:exported="false"
+			android:label="@string/live_now">
+			<intent-filter>
+				<action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+			</intent-filter>
+			<meta-data
+				android:name="android.appwidget.provider"
+				android:resource="@xml/widget_live" />
+		</receiver>
+
+		<receiver
+			android:name=".util.PackageUpdateReceiver"
 			android:enabled="true"
 			android:exported="false">
 			<intent-filter>

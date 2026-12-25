@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	style="@style/WidgetRoot"
+	android:gravity="center_vertical"
+	android:orientation="vertical">
+
+	<TextView
+		style="@style/WidgetText.Secondary"
+		android:text="@string/live_now" />
+
+	<TextView
+		style="@style/WidgetText"
+		android:text="Das Erste" />
+
+	<TextView
+		style="@style/WidgetText"
+		android:text="ARTE" />
+
+	<TextView
+		style="@style/WidgetText"
+		android:text="3sat" />
+
+</LinearLayout>

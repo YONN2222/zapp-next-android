@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="browse_by_genre">Nach Genre stöbern</string>
+	<string name="more_rows">Weitere Reihen</string>
+	<string name="row_of_broadcaster">%1$s bei %2$s</string>
+</resources>

@@ -1,0 +1,4 @@
+# the same files are used by the iOS app, so their bytes must not change
+app/src/main/assets/row-groups.json -text
+app/src/main/assets/source-channels.json -text
+app/src/test/resources/history/*.json -text
