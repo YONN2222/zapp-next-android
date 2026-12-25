@@ -1,0 +1,70 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Validate Gradle wrapper
+      uses: gradle/actions/wrapper-validation@v4
+
+    - name: Set up JDK 17
+      uses: actions/setup-java@v4
+      with:
+        distribution: 'temurin'
+        java-version: 17
+        cache: 'gradle'
+
+    - name: Check that the tag is the version of the app
+      run: grep -q "versionName \"${GITHUB_REF_NAME#v}\"" app/build.gradle
+
+    - name: Restore the signing key
+      env:
+        ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+      run: |
+        if [ -z "$ANDROID_KEYSTORE_BASE64" ]; then
+          echo "::error::The secret ANDROID_KEYSTORE_BASE64 is missing, an unsigned app can not be installed."
+          exit 1
+        fi
+        echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release.keystore"
+        echo "ANDROID_KEYSTORE_FILE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+
+    - name: Test and build
+      env:
+        ZAPP_DOWNLOADS: ${{ vars.ZAPP_DOWNLOADS }}
+        ZAPP_CAST: ${{ vars.ZAPP_CAST }}
+        ZAPP_ANALYTICS_URL: ${{ vars.ZAPP_ANALYTICS_URL }}
+        ZAPP_ANALYTICS_ID: ${{ vars.ZAPP_ANALYTICS_ID }}
+        ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+        ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+      run: ./gradlew lintDebug testDebugUnitTest assembleRelease -Pci
+
+    - name: Check the signature
+      run: |
+        mkdir release
+        cp app/build/outputs/apk/release/app-release.apk "release/Zapp-${GITHUB_REF_NAME#v}.apk"
+        cd release
+        "$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner" verify --verbose --print-certs --min-sdk-version 23 *.apk
+        sha256sum *.apk > "Zapp-${GITHUB_REF_NAME#v}.apk.sha256"
+
+    - name: Create a draft of the release
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        notes="changelogs/$(sed -n 's/.*versionCode //p' app/build.gradle).txt"
+        { cat "fastlane/metadata/android/de/$notes"; printf '\nEnglish: '; cat "fastlane/metadata/android/en-US/$notes"; } > notes.md
+        gh release create "$GITHUB_REF_NAME" release/* --draft --verify-tag --title "Zapp Next ${GITHUB_REF_NAME#v}" --notes-file notes.md
+
+    - name: Delete the signing key
+      if: always()
+      run: rm -f "$RUNNER_TEMP/release.keystore"

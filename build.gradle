@@ -2,7 +2,8 @@
 
 buildscript {
 	ext.about_libraries_version = '15.3.0'
-	ext.nav_version = '2.10.2'
+	// 2.10 needs api level 24
+	ext.nav_version = '2.9.8'
 	ext.kotlin_version = '2.4.21'
 
 	repositories {
@@ -14,7 +15,6 @@ buildscript {
 
 		classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
 
-		classpath "androidx.navigation:navigation-safe-args-gradle-plugin:$nav_version"
 
 		// NOTE: Do not place your application dependencies here; they belong
 		// in the individual module build.gradle files
