@@ -40,6 +40,7 @@ import com.yonn2222.zapp.data.live.program.ProgramShow
 import com.yonn2222.zapp.data.settings.AppSettings
 import com.yonn2222.zapp.data.settings.EntryOrder
 import com.yonn2222.zapp.data.settings.defaultHomeEntries
+import com.yonn2222.zapp.data.usage.UsageNumbers
 import com.yonn2222.zapp.di.KoinModules
 import com.yonn2222.zapp.ui.main.MainScreen
 import com.yonn2222.zapp.ui.theme.KinoTheme
@@ -116,6 +117,8 @@ class TelevisionApp : TestRule {
 	private fun fakes() = module {
 		single { OkHttpClient.Builder().addInterceptor { throw IOException("offline") }.build() }
 		single<List<CatalogSource>>(named("sources")) { listOf(ard, zdf) }
+		// the question would take the focus in builds with a server
+		single { UsageNumbers(get(), get(), get(), "smarttv", serverUrl = "", websiteId = "") }
 		single {
 			Room.inMemoryDatabaseBuilder(context, ZappDatabase::class.java).allowMainThreadQueries().build()
 		}
