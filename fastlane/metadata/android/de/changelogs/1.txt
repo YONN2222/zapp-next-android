@@ -1,0 +1,9 @@
+Die erste Version von Zapp Next. Sie wird neben dem alten Zapp installiert.
+
+* Startseite mit Serien, Filmen und Dokus aller Mediatheken
+* Suche über alle Sender und ein klassischer Modus
+* Live-TV mit Programm und Erinnerungen
+* Downloads, Sprachen, Untertitel und nächste Folge
+* Profile, auch für Kinder, Sammlungen, Verlauf und Statistik
+* Widgets, Sicherung und Abgleich über die eigene Cloud
+* Für Smartphone, Tablet und Android TV

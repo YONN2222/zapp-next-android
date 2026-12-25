@@ -1,16 +1,13 @@
-Zapp ist Teil von MediathekView und gibt dir einen schnellen Zugang zu vielen deutschen öffentlich-rechtlichen Fernsehsendern. Schaue ARD, ZDF und andere Sender live oder aus der Mediathek.
+ARD, ZDF, ARTE und mehr in einer App. Kostenlos, ohne Werbung, ohne Konto.
 
-<b>Features:</b>
-* Android-Client für MediathekView
-* Live-Streams von über 30 Sendern
-* Adaptives Streaming – passend zur Geschwindigkeit deiner Netzwerkverbindung
-* Schneller Sender-Wechsel
-* Aktuelle Programminformationen
-* Sender-Shortcuts für neuere Android-Versionen
-* Sendungen aus fast 20 Mediatheken zum Streamen
-* Bequeme Sendungssuche in der Mediathek
-* Zuschaltbare Untertitel für einige Mediathek-Sendungen
-* Teilen-Funktion für Live- und Mediathek-Videos
-* Hintergrund-Playback
-	
-<b>Achtung:</b> Wenn du Zapp außerhalb deutschlands benutzt, können manche Sender – wie zum Beispiel ZDF – geblockt sein.
+Zapp Next ist ein unabhängiger Fork und nicht die originale App Zapp von MediathekView. Beide Apps lassen sich nebeneinander installieren.
+
+* Serien, Filme und Dokus aller Mediatheken auf einer Startseite
+* Live-TV mit Programm, Favoriten und regionalen Sendern
+* Suche über alle Mediatheken, dazu ein klassischer Modus mit der ganzen Mediathek als Liste
+* Sprachen, Untertitel, Schlummerfunktion, Bild-in-Bild und Hintergrundwiedergabe
+* Downloads, Weiterschauen und Meine Liste
+* Startseite, Sender, Suche und Aussehen lassen sich anpassen
+* Für Smartphone, Tablet und Android TV
+
+Zapp Next ist keine App der Sender. Außerhalb Deutschlands blockieren manche Sender einzelne Sendungen oder ihren Live-Stream.

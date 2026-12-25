@@ -1,0 +1,9 @@
+The first version of Zapp Next. It is installed next to the old Zapp.
+
+* Home with series, films and documentaries of all broadcasters
+* Search across all broadcasters and a classic mode
+* Live TV with programme and reminders
+* Downloads, languages, subtitles and next episode
+* Profiles, also for children, collections, history and statistics
+* Widgets, backup and sync with your own cloud
+* For phones, tablets and Android TV
