@@ -218,6 +218,10 @@ class DownloadStatesTest : DownloadTestCase() {
 				it.mediathekShow.videoUrl.endsWith("new.mp4") && it.downloadStatus == DownloadStatus.QUEUED
 			}
 		}
+		// the status is saved shortly before the new work replaces the old one
+		withTimeout(60.seconds) {
+			while (workOf(asked).id.hashCode() != asked.downloadId) delay(10)
+		}
 		letRun(asked)
 
 		val done = awaitStatus(started.id, DownloadStatus.COMPLETED)
