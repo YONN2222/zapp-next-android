@@ -1,0 +1,178 @@
+{
+ "code": "HOME",
+ "language": "de",
+ "type": "page",
+ "url": "https://www.arte.tv/de/",
+ "metadata": {
+  "title": "ARTE Mediathek | Viel mehr als TV",
+  "description": "Dokus, Filme, Serien, Konzerte aus Europa und der Welt: Tausende Programme werbefrei streamen. Jetzt auf arte.tv!"
+ },
+ "zones": [
+  {
+   "id": "392cd37d-67c0-42d2-9a3e-ced6c139cc09",
+   "code": "genres_HOME",
+   "title": "Alle Genres (App + Web)",
+   "description": "",
+   "displayOptions": {
+    "template": "text-linear"
+   },
+   "link": null,
+   "content": {
+    "data": [
+     {
+      "id": "6f8403b7-47e0-4c0d-bb64-c32a5699f53b",
+      "kind": {
+       "code": "EXTERNAL",
+       "isCollection": false
+      },
+      "mainImage": {
+       "url": "https://api-cdn.arte.tv/img/v2/image/U4vnUKGupw3n7KEVdQXMck/__SIZE__"
+      },
+      "shortDescription": null,
+      "subtitle": null,
+      "title": "Info",
+      "type": "teaser",
+      "ageRating": 0,
+      "availability": null,
+      "clip": null,
+      "duration": null,
+      "geoblocking": {
+       "code": "ALL",
+       "exclusion": [],
+       "inclusion": []
+      },
+      "programId": null,
+      "url": "https://www.arte.tv/de/videos/aktuelles-und-gesellschaft/",
+      "player": {
+       "id": null,
+       "config": "https://api.arte.tv/api/player/v2/config/de/null"
+      },
+      "episodeInfo": null
+     },
+     {
+      "id": "680aa5e2-30d7-4c4b-8004-81b0b954ea2b",
+      "kind": {
+       "code": "EXTERNAL",
+       "isCollection": false
+      },
+      "mainImage": {
+       "url": "https://api-cdn.arte.tv/img/v2/image/5G5C9nL9ssuq4XaeJyNZzj/__SIZE__"
+      },
+      "shortDescription": null,
+      "subtitle": null,
+      "title": "Dokus",
+      "type": "teaser",
+      "ageRating": 0,
+      "availability": null,
+      "clip": null,
+      "duration": null,
+      "geoblocking": {
+       "code": "ALL",
+       "exclusion": [],
+       "inclusion": []
+      },
+      "programId": null,
+      "url": "https://www.arte.tv/de/videos/dokumentationen-und-reportagen/",
+      "player": {
+       "id": null,
+       "config": "https://api.arte.tv/api/player/v2/config/de/null"
+      },
+      "episodeInfo": null
+     }
+    ],
+    "pagination": null
+   }
+  },
+  {
+   "id": "75d62091-cebc-4047-8c6d-f4e43abea2ed",
+   "code": "series",
+   "title": "Unsere Serienhighlights des Jahres",
+   "description": null,
+   "displayOptions": {
+    "template": "horizontal-portrait"
+   },
+   "link": {
+    "page": "SUBCATEGORY_SES",
+    "title": "Mehr",
+    "url": "https://www.arte.tv/de/videos/fernsehfilme-und-serien/serien/"
+   },
+   "content": {
+    "data": [
+     {
+      "id": "32d6f6f8-216d-4b52-886f-01f56affc402",
+      "kind": {
+       "code": "TV_SERIES",
+       "isCollection": true
+      },
+      "mainImage": {
+       "url": "https://api-cdn.arte.tv/img/v2/image/aQ3kTLTPxrjdUwga8smQQU/__SIZE__?type=TEXT"
+      },
+      "shortDescription": "Ronjas 18. Geburtstag endet im Albtraum : ihre Eltern werden verhaftet und das E",
+      "subtitle": "Von der heilen Welt ins Drogenmilieu",
+      "title": "Westend Girl",
+      "type": "teaser",
+      "ageRating": 0,
+      "availability": null,
+      "clip": {
+       "id": "PCA2942",
+       "config": "https://api.arte.tv/api/player/v2/config/de/PCA2942"
+      },
+      "duration": null,
+      "geoblocking": {
+       "code": "DE_FR",
+       "exclusion": [],
+       "inclusion": []
+      },
+      "programId": "RC-028049",
+      "url": "https://www.arte.tv/de/videos/RC-028049/westend-girl/",
+      "player": {
+       "id": "RC-028049",
+       "config": "https://api.arte.tv/api/player/v2/config/de/RC-028049"
+      },
+      "episodeInfo": null
+     },
+     {
+      "id": "98d41c9e-5599-4824-ab42-097f486a34a3",
+      "kind": {
+       "code": "TV_SERIES",
+       "isCollection": true
+      },
+      "mainImage": {
+       "url": "https://api-cdn.arte.tv/img/v2/image/UacNtKfqY9nHN85dBWhPhb/__SIZE__?type=TEXT"
+      },
+      "shortDescription": "In Halifax, West Yorkshire, kämpft Polizeisergeant Catherine Cawood täglich gege",
+      "subtitle": "Britische Krimiserie",
+      "title": "Happy Valley",
+      "type": "teaser",
+      "ageRating": 0,
+      "availability": null,
+      "clip": null,
+      "duration": null,
+      "geoblocking": {
+       "code": "EUR_DE_FR",
+       "exclusion": [],
+       "inclusion": [
+        "ES"
+       ]
+      },
+      "programId": "RC-027708",
+      "url": "https://www.arte.tv/de/videos/RC-027708/happy-valley/",
+      "player": {
+       "id": "RC-027708",
+       "config": "https://api.arte.tv/api/player/v2/config/de/RC-027708"
+      },
+      "episodeInfo": null
+     }
+    ],
+    "pagination": {
+     "links": {
+      "first": "https://api.arte.tv/api/emac/v4/de/web/zones/75d62091-cebc-4047-8c6d-f4e43abea2ed/content?authorizedCountry=DE&page=1",
+      "next": "https://api.arte.tv/api/emac/v4/de/web/zones/75d62091-cebc-4047-8c6d-f4e43abea2ed/content?authorizedCountry=DE&page=2"
+     },
+     "page": 1,
+     "pages": 2
+    }
+   }
+  }
+ ]
+}

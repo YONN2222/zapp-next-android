@@ -1,0 +1,26 @@
+{
+ "channels": [
+  {
+   "id": "swr",
+   "timeSlots": [
+    [
+     {
+      "coreTitle": "Weihnachten mit \"Hannes und der Bürgermeister\"",
+      "title": "Weihnachten mit \"Hannes und der Bürgermeister\"",
+      "synopsis": "Wenn Amtsbote Hannes (Albin Braig) als Knecht Ruprecht und der Bürgermeister (Ka",
+      "broadcastedOn": "2026-12-25T04:35:00+01:00",
+      "broadcastEnd": "2026-12-25T05:40:00+01:00",
+      "channel": {
+       "id": "swrrp"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://programm-api.ard.de/images/MjAyNS0xMS0yMw==/692255c00582d04e68633ebc_1763857856220.jpg?w={width}"
+       }
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

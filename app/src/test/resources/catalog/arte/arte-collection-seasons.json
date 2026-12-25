@@ -1,0 +1,67 @@
+{
+ "code": "RC-022391",
+ "language": "de",
+ "type": "collection",
+ "url": "https://www.arte.tv/de/videos/RC-022391/mord-im-mittsommer/",
+ "metadata": {
+  "title": "Mord im Mittsommer",
+  "description": "In der Krimiserie \"Mord im Mittsommer\", basierend auf der Bestseller-Reihe von V"
+ },
+ "zones": [
+  {
+   "id": "9aa06c3d-6202-47c3-a5a5-1d70fd37ca0a_RC-022391",
+   "code": "collection_content_RC-022391",
+   "title": "Mord im Mittsommer",
+   "description": null,
+   "displayOptions": {
+    "template": "single-collectionContent"
+   },
+   "link": null,
+   "content": {
+    "data": [
+     {
+      "id": "RC-022391",
+      "kind": {
+       "code": "TV_SERIES",
+       "isCollection": true
+      },
+      "mainImage": {
+       "url": "https://api-cdn.arte.tv/img/v2/image/SeAsVtphNbSUoa7BzrmRXj/__SIZE__"
+      },
+      "shortDescription": "In der Krimiserie \"Mord im Mittsommer\", basierend auf der Bestseller-Reihe von V",
+      "subtitle": null,
+      "title": "Mord im Mittsommer",
+      "type": "collection",
+      "description": "In der Krimiserie \"Mord im Mittsommer\", basierend auf der Bestseller-Reihe von V",
+      "video": null,
+      "url": "https://www.arte.tv/de/videos/RC-022391/mord-im-mittsommer/",
+      "availability": {
+       "end": "2026-12-28T22:59:00Z",
+       "start": "2026-06-05T03:00:00Z",
+       "type": "VOD"
+      },
+      "player": {
+       "id": "RC-022391",
+       "config": "https://api.arte.tv/api/player/v2/config/de/RC-022391"
+      }
+     }
+    ],
+    "pagination": null
+   }
+  },
+  {
+   "id": "de609ad5-a957-4109-b7a9-869826256ed1_RC-022391",
+   "code": "collection_videos_RC-022391",
+   "title": "Alle Videos",
+   "description": null,
+   "displayOptions": {
+    "template": "horizontal-landscape"
+   },
+   "link": null,
+   "content": {
+    "data": [],
+    "pagination": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "attributes": {
+  "duration": {
+   "value": 301000
+  },
+  "geoLocation": {
+   "value": "none"
+  },
+  "fsk": {
+   "value": "none"
+  }
+ },
+ "captions": [
+  {
+   "offset": 0,
+   "format": "ebu-tt-d-basic-de",
+   "language": "deu",
+   "class": "hoh",
+   "uri": "https://www.kika.de/baumhaus/videos/dreihundertsiebenundfuenfzig-eine-schnur-fuer-den-wichtelschlitten-100-subtitle.xml"
+  },
+  {
+   "offset": 0,
+   "format": "webvtt",
+   "language": "deu",
+   "class": "hoh",
+   "uri": "https://www.kika.de/baumhaus/videos/dreihundertsiebenundfuenfzig-eine-schnur-fuer-den-wichtelschlitten-100-subtitle_xsl-ebutt2webvttExtended.vtt"
+  }
+ ],
+ "playerId": "ngplayer_2_3",
+ "priorityList": [
+  {
+   "formitaeten": [
+    {
+     "qualities": [
+      {
+       "audio": {
+        "tracks": [
+         {
+          "language": "deu",
+          "class": "main",
+          "uri": "https://kika-vod.ard-mcdn.de/hls-od/kika/online/mp4dyn/c/FCMS-c092db47-6914-4f2f-a174-bf0527f37e84-,6b00429f6b07,31e0be270130,5a2c8da1cdb7,087bde46997e,_c0.mp4.csmil/master.m3u8"
+         }
+        ]
+       },
+       "hd": false,
+       "quality": "auto"
+      }
+     ],
+     "mimeType": "application/x-mpegURL",
+     "type": "h264_aac_ts_http_m3u8_http",
+     "facets": []
+    }
+   ]
+  },
+  {
+   "formitaeten": [
+    {
+     "qualities": [
+      {
+       "audio": {
+        "tracks": [
+         {
+          "language": "deu",
+          "class": "main",
+          "uri": "http://kika-progressive.ard-mcdn.de/kika_de-prod/online/mp4dyn/c/FCMS-c092db47-6914-4f2f-a174-bf0527f37e84-31e0be270130_c0.mp4"
+         }
+        ]
+       },
+       "hd": false,
+       "quality": "medium"
+      },
+      {
+       "audio": {
+        "tracks": [
+         {
+          "language": "deu",
+          "class": "main",
+          "uri": "http://kika-progressive.ard-mcdn.de/kika_de-prod/online/mp4dyn/c/FCMS-c092db47-6914-4f2f-a174-bf0527f37e84-087bde46997e_c0.mp4"
+         }
+        ]
+       },
+       "hd": true,
+       "quality": "high"
+      },
+      {
+       "audio": {
+        "tracks": [
+         {
+          "language": "deu",
+          "class": "main",
+          "uri": "http://kika-progressive.ard-mcdn.de/kika_de-prod/online/mp4dyn/c/FCMS-c092db47-6914-4f2f-a174-bf0527f37e84-6b00429f6b07_c0.mp4"
+         }
+        ]
+       },
+       "hd": false,
+       "quality": "low"
+      }
+     ],
+     "mimeType": "video/mp4",
+     "type": "h264_aac_mp4_http_na_na",
+     "facets": [
+      "progressive"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "mediaList": [
+  {
+   "id": "love",
+   "type": "EPISODE",
+   "title": "Love Actually – Tatsächlich Liebe",
+   "imageUrl": "https://images.test/love.png",
+   "duration": 7754800,
+   "show": {
+    "title": "Film",
+    "topicList": [
+     {
+      "id": "1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ad",
+   "type": "EPISODE",
+   "title": "Rentner K. gegen den Staat – mit Audiodeskription",
+   "show": {
+    "title": "True Crime Schweiz"
+   }
+  },
+  {
+   "id": "trailer",
+   "type": "TRAILER",
+   "title": "Vorschau"
+  },
+  {
+   "id": "trailer2",
+   "type": "EPISODE",
+   "title": "Trailer: Unsere kleine Botschaft"
+  },
+  {
+   "id": "einstein",
+   "type": "EPISODE",
+   "title": "Der Päckli-Wahnsinn",
+   "duration": 2091560,
+   "show": {
+    "title": "Einstein"
+   }
+  }
+ ]
+}

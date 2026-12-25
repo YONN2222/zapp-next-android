@@ -1,0 +1,153 @@
+{
+ "teasers": [
+  {
+   "availableTo": "2028-12-21T22:59:59Z",
+   "binaryFeatures": [
+    "UT"
+   ],
+   "coreAssetType": "EPISODE",
+   "duration": 2628,
+   "id": "3JvraZLz6r8E9VJOSjxe0m:5653722160365439625",
+   "images": {
+    "aspect16x9": {
+     "title": "Reinhard Mey - Soundtrack eines Landes",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:fc7c9a4d0359fb4d?w={width}&ch=d6dc79de7367855d"
+    },
+    "aspect3x4": {
+     "title": "Reinhard Mey - Soundtrack eines Landes",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:7e119461caa8002c?ch=d7266a172593db48&w={width}"
+    }
+   },
+   "isChildContent": false,
+   "longTitle": "Reinhard Mey · Soundtrack eines Landes ",
+   "maturityContentRating": "NONE",
+   "mediumTitle": "Reinhard Mey · Soundtrack eines Landes ",
+   "publicationService": {
+    "name": "rbb",
+    "id": "b3JnYW5pemF0aW9uX1JCQg"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/rbb/editorials/3JvraZLz6r8E9VJOSjxe0m%3A5653722160365439625",
+     "id": "3JvraZLz6r8E9VJOSjxe0m:5653722160365439625",
+     "title": "Reinhard Mey · Soundtrack eines Landes ",
+     "type": "application/vnd.ard.teaser+json"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/rbb/item/Y3JpZDovL3JiYl9lOThmZjcyZC03ZmM3LTQ5OGEtODdkOC1hNjA3Mjg4NGY0ZDdfcHVibGljYXRpb24?devicetype=pc&embedded=true",
+     "id": "Y3JpZDovL3JiYl9lOThmZjcyZC03ZmM3LTQ5OGEtODdkOC1hNjA3Mjg4NGY0ZDdfcHVibGljYXRpb24",
+     "title": "Reinhard Mey · Soundtrack eines Landes",
+     "type": "application/vnd.ard.page+json"
+    }
+   },
+   "shortTitle": "Reinhard Mey · Soundtrack eines Landes",
+   "show": {
+    "binaryFeatures": [
+     "UT"
+    ],
+    "coreAssetType": "SINGLE",
+    "id": "crid://rbb-online.de/reinhard-mey-soundtrack-eines-landes",
+    "images": {},
+    "isChildContent": false,
+    "publisher": {
+     "name": "rbb",
+     "id": "b3JnYW5pemF0aW9uX1JCQg"
+    },
+    "self": {
+     "id": "Y3JpZDovL3JiYi1vbmxpbmUuZGUvcmVpbmhhcmQtbWV5LXNvdW5kdHJhY2stZWluZXMtbGFuZGVz",
+     "title": "Reinhard Mey – Soundtrack eines Landes",
+     "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL3JiYi1vbmxpbmUuZGUvcmVpbmhhcmQtbWV5LXNvdW5kdHJhY2stZWluZXMtbGFuZGVz",
+     "type": "application/vnd.ard.grouping+json"
+    },
+    "synopsis": "Dokumentation Deutschland 2026 +++ Reinhard Mey singt seit über sechs Jahrzehnte",
+    "title": "Reinhard Mey – Soundtrack eines Landes"
+   },
+   "type": "poster"
+  },
+  {
+   "availableTo": "2031-12-22T23:00:00Z",
+   "binaryFeatures": [
+    "UT",
+    "AD"
+   ],
+   "coreAssetType": "EPISODE",
+   "duration": 1740,
+   "id": "3JvraZLz6r8E9VJOSjxe0m:1327689316620819878",
+   "images": {
+    "aspect16x9": {
+     "title": "Ilka Bessin und das Rätsel Weihnachten - Cover unbranded\r ",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a51f3a3865b8475d?w={width}&ch=cede0bcf3b853761"
+    },
+    "aspect3x4": {
+     "title": "Ilka Bessin und das Rätsel Weihnachten",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:29f94c8c416f90dc?ch=883cebe853b76773&w={width}"
+    }
+   },
+   "isChildContent": false,
+   "longTitle": "Ilka Bessin und das Rätsel Weihnachten",
+   "maturityContentRating": "NONE",
+   "mediumTitle": "Ilka Bessin und das Rätsel Weihnachten",
+   "publicationService": {
+    "name": "MDR",
+    "id": "b3JnYW5pemF0aW9uX01EUg"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/mdr/editorials/3JvraZLz6r8E9VJOSjxe0m%3A1327689316620819878",
+     "id": "3JvraZLz6r8E9VJOSjxe0m:1327689316620819878",
+     "title": "Ilka Bessin und das Rätsel Weihnachten",
+     "type": "application/vnd.ard.teaser+json"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/mdr/item/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy82MGJiM2IzZi02ZWE3LTQxYzctOGRhNy1hMzM4YmM5YzkzNDk?devicetype=pc&embedded=true",
+     "id": "Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy82MGJiM2IzZi02ZWE3LTQxYzctOGRhNy1hMzM4YmM5YzkzNDk",
+     "title": "Ilka Bessin und das Rätsel Weihnachten",
+     "type": "application/vnd.ard.page+json"
+    }
+   },
+   "shortTitle": "Ilka Bessin und das Rätsel Weihnachten",
+   "show": {
+    "binaryFeatures": [
+     "UT",
+     "AD"
+    ],
+    "coreAssetType": "SINGLE",
+    "id": "crid://mdr.de/sendereihen/6d336901-9586-49d5-b227-8ea6b2ced6f0 25969123-a616-4c3d-8f95-5a3124cb2999",
+    "images": {},
+    "isChildContent": false,
+    "publisher": {
+     "name": "MDR",
+     "id": "b3JnYW5pemF0aW9uX01EUg"
+    },
+    "self": {
+     "id": "Y3JpZDovL21kci5kZS9zZW5kZXJlaWhlbi82ZDMzNjkwMS05NTg2LTQ5ZDUtYjIyNy04ZWE2YjJjZWQ2",
+     "title": "Ilka Bessin und das Rätsel Weihnachten",
+     "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL21kci5kZS9zZW5kZXJlaWhlbi82ZDMzNjkwMS05NTg2LTQ5ZDUtYjIyNy04ZWE2YjJjZWQ2ZjAgMjU5NjkxMjMtYTYxNi00YzNkLThmOTUtNWEzMTI0Y2IyOTk5",
+     "type": "application/vnd.ard.grouping+json"
+    },
+    "synopsis": "Weihnachten: ein Fest voller Rituale, Geschichten und großer Erwartungen. Auch f",
+    "title": "Ilka Bessin und das Rätsel Weihnachten"
+   },
+   "type": "poster"
+  }
+ ],
+ "compilationType": "editorial",
+ "pagination": {
+  "pageNumber": 1,
+  "pageSize": 3,
+  "totalElements": 35
+ },
+ "isChildContent": false,
+ "id": "3JvraZLz6r8E9VJOSjxe0m:3945748791191973508",
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/3JvraZLz6r8E9VJOSjxe0m%3A3945748791191973508?pageNumber=1&pageSize=3&embedded=true",
+   "id": "3JvraZLz6r8E9VJOSjxe0m:3945748791191973508",
+   "title": "Spannende Dokus und Reportagen",
+   "type": "application/vnd.ard.widget+json"
+  }
+ },
+ "size": "m",
+ "title": "Spannende Dokus und Reportagen",
+ "type": "gridlist"
+}

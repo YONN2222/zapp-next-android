@@ -1,0 +1,104 @@
+{
+ "data": {
+  "searchDocuments": {
+   "pageInfo": {
+    "hasNextPage": false,
+    "endCursor": "Mg=="
+   },
+   "results": [
+    {
+     "item": {
+      "__typename": "EndlessSeriesSmartCollection",
+      "id": "p12_sendebereich_5988794",
+      "canonical": "das-traumschiff-104",
+      "title": "Das Traumschiff",
+      "teaser": {
+       "title": "Das Traumschiff",
+       "description": "Leinen los! Das Traumschiff steuert Sehnsuchtsorte auf der ganzen Welt an – und",
+       "imageWithoutLogo": {
+        "layouts": {
+         "dim384X216": "https://www.zdf.de/assets/hero-das-traumschiff-2026-100~384x216?cb=1795526969124",
+         "dim768X432": "https://www.zdf.de/assets/hero-das-traumschiff-2026-100~768x432?cb=1795526969124",
+         "dim1280X720": "https://www.zdf.de/assets/hero-das-traumschiff-2026-100~1280x720?cb=1795526969124"
+        }
+       }
+      },
+      "contentOwner": {
+       "title": "ZDF"
+      },
+      "countSeasons": 37
+     }
+    },
+    {
+     "item": {
+      "__typename": "MovieSmartCollection",
+      "id": "phoenix_video_phoenix_5192716-movie",
+      "canonical": "traumschiffe-des-sozialismus-movie-100",
+      "title": "Traumschiffe des Sozialismus",
+      "teaser": {
+       "title": "Traumschiffe des Sozialismus",
+       "description": "Traumschiffe des Sozialismus",
+       "imageWithoutLogo": {
+        "layouts": {
+         "dim384X216": "https://www.zdf.de/assets/teaser-phoenix-traumschiffe-des-sozialismus-5192716-100~384x216?cb=1776863905151",
+         "dim768X432": "https://www.zdf.de/assets/teaser-phoenix-traumschiffe-des-sozialismus-5192716-100~768x432?cb=1776863905151",
+         "dim1280X720": "https://www.zdf.de/assets/teaser-phoenix-traumschiffe-des-sozialismus-5192716-100~1280x720?cb=1776863905151"
+        }
+       }
+      },
+      "contentOwner": {
+       "title": "phoenix"
+      },
+      "video": {
+       "id": "phoenix_video_phoenix_5192716",
+       "canonical": "phoenix-traumschiffe-des-sozialismus-100",
+       "title": "Traumschiffe des Sozialismus",
+       "editorialDate": "2026-05-18T06:55:00.000000+00:00",
+       "contentType": "EPISODE",
+       "currentMediaType": "EPISODE",
+       "teaser": {
+        "title": "Traumschiffe des Sozialismus",
+        "description": "Traumschiffe des Sozialismus",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim384X216": "https://www.zdf.de/assets/teaser-phoenix-traumschiffe-des-sozialismus-5192716-100~384x216?cb=1776863905151",
+          "dim768X432": "https://www.zdf.de/assets/teaser-phoenix-traumschiffe-des-sozialismus-5192716-100~768x432?cb=1776863905151",
+          "dim1280X720": "https://www.zdf.de/assets/teaser-phoenix-traumschiffe-des-sozialismus-5192716-100~1280x720?cb=1776863905151"
+         }
+        }
+       },
+       "episodeInfo": {
+        "episodeNumber": 80
+       },
+       "smartCollection": {
+        "id": "phoenix_video_phoenix_5192716-movie",
+        "canonical": "traumschiffe-des-sozialismus-movie-100",
+        "title": "Traumschiffe des Sozialismus"
+       },
+       "contentOwner": {
+        "title": "phoenix"
+       },
+       "availability": {
+        "fskBlocked": false,
+        "vod": {
+         "visibleTo": "2028-06-30T21:59:00.000000+00:00",
+         "fsk": "none"
+        }
+       },
+       "currentMedia": {
+        "nodes": [
+         {
+          "ptmdTemplate": "/content/documents/phoenix-traumschiffe-des-sozialismus-5192716-100.json?profile=tmd",
+          "vodMediaType": "DEFAULT",
+          "duration": 919,
+          "geoLocation": "NONE"
+         }
+        ]
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

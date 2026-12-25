@@ -1,0 +1,45 @@
+{
+ "data": [
+  {
+   "id": "small",
+   "title": "Auf und davon",
+   "numberOfEpisodes": 20,
+   "topicList": [
+    "516421f0-ec89-43ba-823b-1b5ceec262f3"
+   ]
+  },
+  {
+   "id": "dok",
+   "title": "DOK",
+   "posterImageUrl": "https://images.test/dok-2x3.jpg",
+   "posterImageIsFallbackUrl": false,
+   "numberOfEpisodes": 1161,
+   "topicList": [
+    "516421f0-ec89-43ba-823b-1b5ceec262f3"
+   ]
+  },
+  {
+   "id": "sign",
+   "title": "DOK in Gebärdensprache",
+   "numberOfEpisodes": 900,
+   "topicList": [
+    "516421f0-ec89-43ba-823b-1b5ceec262f3"
+   ]
+  },
+  {
+   "id": "blind",
+   "title": "BLIND",
+   "posterImageUrl": "https://images.test/default.jpg",
+   "posterImageIsFallbackUrl": true,
+   "numberOfEpisodes": 8,
+   "topicList": [
+    "fa793c13-bebc-41b9-9710-bf8a34192c15"
+   ]
+  },
+  {
+   "id": "none",
+   "title": "#SayHi – Eure Videos",
+   "numberOfEpisodes": 1690
+  }
+ ]
+}

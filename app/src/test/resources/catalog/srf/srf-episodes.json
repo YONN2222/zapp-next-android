@@ -1,0 +1,37 @@
+{
+ "show": {
+  "lead": "Krimiserie aus München."
+ },
+ "episodeList": [
+  {
+   "mediaList": [
+    {
+     "id": "b",
+     "type": "EPISODE",
+     "title": "Schwarzmond (Staffel 14, Folge 8)",
+     "validTo": "2027-01-14T23:59:59+01:00"
+    }
+   ]
+  },
+  {
+   "mediaList": [
+    {
+     "id": "c",
+     "type": "EPISODE",
+     "title": "Bewährungsprobe (Staffel 15, Folge 1)",
+     "validTo": "2027-01-07T23:59:59+01:00"
+    }
+   ]
+  },
+  {
+   "mediaList": [
+    {
+     "id": "a",
+     "type": "EPISODE",
+     "title": "Nachtgold (Staffel 14, Folge 7)",
+     "validTo": "2026-12-31T23:59:59+01:00"
+    }
+   ]
+  }
+ ]
+}

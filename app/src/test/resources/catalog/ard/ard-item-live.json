@@ -1,0 +1,89 @@
+{
+ "widgets": [
+  {
+   "mediaCollection": {
+    "embedded": {
+     "id": "urn:ard:permanent-livestream:40cda00527f23e63",
+     "meta": {
+      "images": [
+       {
+        "kind": "preview",
+        "url": "https://api.ardmediathek.de/image-service/images/urn:ard:image:5982ae4e4405d7c8?w=960&ch=76f05ceb80516a17",
+        "title": "Das Erste im Livestream - Standbild"
+       }
+      ],
+      "title": "Das Erste",
+      "synopsis": "Das Erste im Livestream - die aktuelle Sendung jetzt live",
+      "publicationService": {
+       "name": "Das Erste"
+      }
+     },
+     "streams": [
+      {
+       "media": [
+        {
+         "url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+         "mimeType": "application/vnd.apple.mpegurl",
+         "audios": [
+          {
+           "kind": "standard",
+           "languageCode": "deu"
+          }
+         ],
+         "maxHResolutionPx": 1920,
+         "subtitles": []
+        }
+       ],
+       "kind": "main"
+      }
+     ],
+     "isGeoBlocked": true,
+     "live": {},
+     "subtitles": []
+    },
+    "href": "https://api.ardmediathek.de/page-gateway/mediacollectionv6/Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ?isTv=false"
+   },
+   "isChildContent": false,
+   "binaryFeatures": [],
+   "availableTo": null,
+   "broadcastedOn": "2021-10-20T07:12:18.06Z",
+   "geoblocked": false,
+   "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ",
+   "image": {
+    "title": "Das Erste im Livestream - Standbild",
+    "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:5982ae4e4405d7c8?w={width}&ch=76f05ceb80516a17"
+   },
+   "maturityContentRating": "NONE",
+   "pagination": null,
+   "publicationService": {
+    "name": "Das Erste",
+    "id": "b3JnYW5pemF0aW9uX0RhcyBFcnN0ZQ"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/daserste/editorials/player_livestream_widget_daserste/item/Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ?pageNumber=0&pageSize=100&embedded=true",
+     "id": "player_livestream_widget_daserste",
+     "title": "Das Erste",
+     "type": "application/vnd.ard.widget+json"
+    }
+   },
+   "show": null,
+   "synopsis": "Das Erste im Livestream - die aktuelle Sendung jetzt live",
+   "title": "Das Erste",
+   "type": "player_live"
+  }
+ ],
+ "coreAssetType": "PERMANENT_LIVESTREAM",
+ "fskRating": "NONE",
+ "id": "player_live-page-daserste",
+ "isChildContent": false,
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/pages/daserste/item/Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ?embedded=true",
+   "id": "player_live-page-daserste",
+   "title": "Das Erste",
+   "type": "application/vnd.ard.page+json"
+  }
+ },
+ "title": "Das Erste"
+}

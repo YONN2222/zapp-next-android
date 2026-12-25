@@ -1,0 +1,19 @@
+{
+ "searchResultShowList": [
+  {
+   "id": "3b016ffc",
+   "title": "DOK",
+   "transmission": "TV"
+  },
+  {
+   "id": "1edaccd3",
+   "title": "DOK in Gebärdensprache",
+   "transmission": "TV"
+  },
+  {
+   "id": "radio",
+   "title": "DOK im Radio",
+   "transmission": "RADIO"
+  }
+ ]
+}

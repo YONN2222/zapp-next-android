@@ -1,0 +1,310 @@
+{
+ "channels": [
+  {
+   "id": "daserste",
+   "timeSlots": [
+    [
+     {
+      "coreTitle": "Elora, Cleo, Charlotte und ihr Weihnachtsmärchen",
+      "title": "Elora, Cleo, Charlotte und ihr Weihnachtsmärchen",
+      "synopsis": "Elora, Cleo und Charlotte stehen vor einer großen Herausforderung. Sie treten mi",
+      "broadcastedOn": "2026-12-24T05:30:00+01:00",
+      "broadcastEnd": "2026-12-24T05:55:00+01:00",
+      "channel": {
+       "id": "daserste"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:50b53acd8e954e0f/16x9?imwidth=1920&ch=3bf487418264e299&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Der scheinheilige Nikolaus",
+      "title": "Der scheinheilige Nikolaus",
+      "synopsis": "Der achtjährige Artem und seine Familie wollen Weihnachten in den verschneiten B",
+      "broadcastedOn": "2026-12-24T05:55:00+01:00",
+      "broadcastEnd": "2026-12-24T07:05:00+01:00",
+      "channel": {
+       "id": "daserste"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://programm-api.ard.de/images/MjAyNS0xMS0wNQ==/690a9abe71461670ee5707b3_1762302655038.jpg?w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Shaun, das Schaf - Es ist ein Schaf entsprungen",
+      "title": "Shaun, das Schaf - Es ist ein Schaf entsprungen",
+      "synopsis": "Es ist Weihnachtszeit auf der Farm. Die Schafe freuen sich auf das festliche Tre",
+      "broadcastedOn": "2026-12-24T07:05:00+01:00",
+      "broadcastEnd": "2026-12-24T07:35:00+01:00",
+      "channel": {
+       "id": "daserste"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:4a873703e2bfa20d/16x9?imwidth=1920&ch=a1be484ba5e3645c&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Nussknacker und Mausekönig",
+      "title": "Nussknacker und Mausekönig",
+      "synopsis": "Marie und Fritz können die weihnachtliche Bescherung kaum erwarten. Neben den Ge",
+      "broadcastedOn": "2026-12-24T07:35:00+01:00",
+      "broadcastEnd": "2026-12-24T08:35:00+01:00",
+      "channel": {
+       "id": "daserste"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:afc16533f7978fd2/16x9?imwidth=1920&ch=d237fe1a492e288d&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Hänsel und Gretel",
+      "title": "Hänsel und Gretel",
+      "synopsis": "Märchenfilm Deutschland 2012 +++ \"Wir müssen die Kinder loswerden!\" Die Stiefmut",
+      "broadcastedOn": "2026-12-24T08:35:00+01:00",
+      "broadcastEnd": "2026-12-24T09:35:00+01:00",
+      "channel": {
+       "id": "daserste"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:c2626bfecce37b72/16x9?imwidth=1920&ch=b999355f47f47045&w={width}"
+       }
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "kika",
+   "timeSlots": [
+    [
+     {
+      "coreTitle": "Kikaninchen Schnipselwelt",
+      "title": "Kikaninchen Schnipselwelt",
+      "synopsis": "\"Komm, lass uns spielen! Heute ist ein schöner Tag. Einer von ganz vielen. Ein T",
+      "broadcastedOn": "2026-12-24T06:00:00+01:00",
+      "broadcastEnd": "2026-12-24T06:05:00+01:00",
+      "channel": {
+       "id": "kika"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:9daac2a0cc114208/16x9?imwidth=1920&ch=e86dfe833d2e15ee&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Mascha und der Bär",
+      "title": "Mascha und der Bär",
+      "synopsis": "Der Bär hat Geburtstag und möchte mit seinen Freunden feiern, aber er ermahnt Ma",
+      "broadcastedOn": "2026-12-24T06:05:00+01:00",
+      "broadcastEnd": "2026-12-24T06:10:00+01:00",
+      "channel": {
+       "id": "kika"
+      }
+     },
+     {
+      "coreTitle": "Mascha und der Bär - Die Kinderlieder",
+      "title": "Mascha und der Bär - Die Kinderlieder",
+      "synopsis": "Auf einer Fahrradtour trifft Mascha drei Schafe, ein schwarzes, ein weißes und e",
+      "broadcastedOn": "2026-12-24T06:10:00+01:00",
+      "broadcastEnd": "2026-12-24T06:15:00+01:00",
+      "channel": {
+       "id": "kika"
+      }
+     },
+     {
+      "coreTitle": "Shaun das Schaf",
+      "title": "Shaun das Schaf",
+      "synopsis": "Bitzer ist erkältet! Der Bauer nimmt den Hofhund mit ins Haus und bereitet ihm e",
+      "broadcastedOn": "2026-12-24T06:20:00+01:00",
+      "broadcastEnd": "2026-12-24T06:25:00+01:00",
+      "channel": {
+       "id": "kika"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://programm-api.ard.de/images/MjAyNi0wNS0yOQ==/6a1a241606cf054c8aa2b78a_1780098070641.jpg?w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Kikaninchen Schnipselwelt",
+      "title": "Kikaninchen Schnipselwelt",
+      "synopsis": "Kikaninchen und Christian besuchen den Weihnachtswald, wo ein wunderschön geschm",
+      "broadcastedOn": "2026-12-24T06:30:00+01:00",
+      "broadcastEnd": "2026-12-24T06:35:00+01:00",
+      "channel": {
+       "id": "kika"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://programm-api.ard.de/images/MjAyNi0xMC0xOQ==/6ad6a9460b9c4d7f59c49774_1792452934067.jpg?w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Feuerwehrmann Sam",
+      "title": "Feuerwehrmann Sam",
+      "synopsis": "Es ist Weihnachtszeit in Pontypandy. Sarah möchte mit Norman den Kai der Stadt i",
+      "broadcastedOn": "2026-12-24T06:35:00+01:00",
+      "broadcastEnd": "2026-12-24T06:45:00+01:00",
+      "channel": {
+       "id": "kika"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:30a948af4fc72904/16x9?imwidth=1920&ch=07b94542397df367&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Die Sendung mit dem Elefanten",
+      "title": "Die Sendung mit dem Elefanten",
+      "synopsis": "Die Welt ist elefantastisch - Augen auf und mitgemacht! Der kleine blaue Elefant",
+      "broadcastedOn": "2026-12-24T06:55:00+01:00",
+      "broadcastEnd": "2026-12-24T07:19:00+01:00",
+      "channel": {
+       "id": "kika"
+      }
+     },
+     {
+      "coreTitle": "Kikaninchen Schnipselwelt",
+      "title": "Kikaninchen Schnipselwelt",
+      "synopsis": "Kikaninchen ist mit einer Laterne auf dem Weg zu Freunden. Als die Laterne unter",
+      "broadcastedOn": "2026-12-24T07:19:00+01:00",
+      "broadcastEnd": "2026-12-24T07:20:00+01:00",
+      "channel": {
+       "id": "kika"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://programm-api.ard.de/images/MjAyNi0xMC0xOQ==/6ad6a9460b9c4d7f59c49774_1792452934067.jpg?w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Lauras Stern",
+      "title": "Lauras Stern",
+      "synopsis": "Die Kindergärtnerin Frau Federlein hat bald Geburtstag. Sie wird 40 und will an",
+      "broadcastedOn": "2026-12-24T07:20:00+01:00",
+      "broadcastEnd": "2026-12-24T07:35:00+01:00",
+      "channel": {
+       "id": "kika"
+      }
+     },
+     {
+      "coreTitle": "Weihnachten mit Ernie & Bert",
+      "title": "Weihnachten mit Ernie & Bert",
+      "synopsis": "Voller Vorfreude erwarten Ernie und Bert den Besuch des Weihnachtsmanns. Allerdi",
+      "broadcastedOn": "2026-12-24T07:45:00+01:00",
+      "broadcastEnd": "2026-12-24T08:40:00+01:00",
+      "channel": {
+       "id": "kika"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:defa973d5ec67a1c/16x9?imwidth=1920&ch=36517550e74ff65e&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Dr. Brumm & Bauer Hackenpiep feiern Weihnachten",
+      "title": "Dr. Brumm & Bauer Hackenpiep feiern Weihnachten",
+      "synopsis": "Dr. Brumm und seine Freunde feiern dieses Jahr mit Bauer Hackenpiep ein ganz bes",
+      "broadcastedOn": "2026-12-24T08:40:00+01:00",
+      "broadcastEnd": "2026-12-24T08:55:00+01:00",
+      "channel": {
+       "id": "kika"
+      }
+     },
+     {
+      "coreTitle": "Weihnachten bei den Musifanten",
+      "title": "Weihnachten bei den Musifanten",
+      "synopsis": "Die beiden Musifanten Opa Günter und Enkelkind Charlie begeben sich im tief ver",
+      "broadcastedOn": "2026-12-24T08:55:00+01:00",
+      "broadcastEnd": "2026-12-24T09:20:00+01:00",
+      "channel": {
+       "id": "kika"
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ndr",
+   "timeSlots": [
+    [
+     {
+      "coreTitle": "DAS! Rote Sofa",
+      "title": "DAS! Rote Sofa",
+      "synopsis": "Cornelia Poletto verbindet norddeutsche Bodenständigkeit mit mediterraner Lebens",
+      "broadcastedOn": "2026-12-24T05:15:00+01:00",
+      "broadcastEnd": "2026-12-24T06:00:00+01:00",
+      "channel": {
+       "id": "ndr"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:b8e11589c23e89b8/16x9?imwidth=1920&ch=6c705a0bdbbedee7&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Der Seehund von Sanderoog",
+      "title": "Der Seehund von Sanderoog",
+      "synopsis": "Die zwölfjährige Milla muss mal wieder mit ihrer Mutter umziehen. Dieses Mal geh",
+      "broadcastedOn": "2026-12-24T06:00:00+01:00",
+      "broadcastEnd": "2026-12-24T07:30:00+01:00",
+      "channel": {
+       "id": "ndr"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:287bb7541984e785/16x9?imwidth=1920&ch=79988f0008677d00&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Weiße Weihnachten mit Wincent Weiss",
+      "title": "Weiße Weihnachten mit Wincent Weiss",
+      "synopsis": "Weihnachten ist nicht nur das Fest der Liebe, sondern auch der Freundschaft und",
+      "broadcastedOn": "2026-12-24T07:30:00+01:00",
+      "broadcastEnd": "2026-12-24T09:00:00+01:00",
+      "channel": {
+       "id": "ndr"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:f4deddb52e84fc88/16x9?imwidth=1920&ch=5310150eca2fdfe4&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Nordmagazin",
+      "title": "Nordmagazin",
+      "synopsis": "Unser Land in 30 Minuten: Regionale Information und Unterhaltung aus Mecklenburg-Vorpommern jeden Abend um 19:30 Uhr.",
+      "broadcastedOn": "2026-12-24T09:00:00+01:00",
+      "broadcastEnd": "2026-12-24T09:30:00+01:00",
+      "channel": {
+       "id": "ndr"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:edc6a34702768dd7/16x9?imwidth=1920&ch=07a01805c17afa84&w={width}"
+       }
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

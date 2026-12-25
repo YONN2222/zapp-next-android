@@ -1,0 +1,626 @@
+{
+ "widgets": [
+  {
+   "teasers": [
+    {
+     "availableTo": "2027-09-10T03:30:00Z",
+     "binaryFeatures": [
+      "UT",
+      "AD"
+     ],
+     "broadcastedOn": "2026-09-19T18:15:00Z",
+     "coreAssetType": "EPISODE",
+     "duration": 2313,
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmc",
+     "images": {
+      "aspect16x9": {
+       "title": "Babylon Berlin, Staffel 5, Folge 1",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:974cd1703815675d?w={width}&ch=aebe85c43b6a32c6"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01)",
+     "maturityContentRating": "FSK12",
+     "mediumTitle": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01)",
+     "publicationService": {
+      "name": "ARD",
+      "id": "b3JnYW5pemF0aW9uX0FSRA"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/items/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmc",
+       "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmc",
+       "title": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01)",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmc",
+       "title": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01)",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01)",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "DGS",
+       "AD"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://daserste.de/babylon-berlin",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ARD",
+       "id": "b3JnYW5pemF0aW9uX0FSRA"
+      },
+      "self": {
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "title": "Babylon Berlin",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Die fünfte und letzte Staffel der Erfolgsserie in der ARD Mediathek.\r\n\r\nDie Auto",
+      "title": "Babylon Berlin"
+     },
+     "type": "ondemand"
+    },
+    {
+     "availableTo": "2027-09-10T03:30:00Z",
+     "binaryFeatures": [
+      "UT",
+      "AD"
+     ],
+     "broadcastedOn": "2026-09-19T18:55:00Z",
+     "coreAssetType": "EPISODE",
+     "duration": 2474,
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmc",
+     "images": {
+      "aspect16x9": {
+       "title": "Babylon Berlin, Staffel 5, Folge 2",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:ab9cee3ddabe0686?w={width}&ch=3408512117168b64"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02)",
+     "maturityContentRating": "FSK12",
+     "mediumTitle": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02)",
+     "publicationService": {
+      "name": "ARD",
+      "id": "b3JnYW5pemF0aW9uX0FSRA"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/items/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmc",
+       "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmc",
+       "title": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02)",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmc",
+       "title": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02)",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02)",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "DGS",
+       "AD"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://daserste.de/babylon-berlin",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ARD",
+       "id": "b3JnYW5pemF0aW9uX0FSRA"
+      },
+      "self": {
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "title": "Babylon Berlin",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Die fünfte und letzte Staffel der Erfolgsserie in der ARD Mediathek.\r\n\r\nDie Auto",
+      "title": "Babylon Berlin"
+     },
+     "type": "ondemand"
+    }
+   ],
+   "compilationType": "itemsOfSeason",
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 48,
+    "totalElements": 12
+   },
+   "isChildContent": false,
+   "binaryFeatures": [],
+   "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/asset/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu?pageNumber=0&pageSize=48&embedded=true&seasoned=true&seasonNumber=5&withAudiodescription=false&withOriginalWithSubtitle=false&withOriginalversion=false&single=false",
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+     "title": "Staffel 5",
+     "type": "application/vnd.ard.widget+json"
+    }
+   },
+   "seasonNumber": "5",
+   "size": "m",
+   "title": "Staffel 5",
+   "type": "gridlist",
+   "withAudiodescription": false,
+   "withOriginalWithSubtitle": false
+  },
+  {
+   "teasers": [
+    {
+     "availableTo": "2027-09-10T03:30:00Z",
+     "binaryFeatures": [
+      "AD",
+      "UT"
+     ],
+     "broadcastedOn": "2026-09-19T18:15:00Z",
+     "coreAssetType": "EPISODE",
+     "duration": 2313,
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg",
+     "images": {
+      "aspect16x9": {
+       "title": "Babylon Berlin, Staffel 5, Folge 1",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:974cd1703815675d?w={width}&ch=aebe85c43b6a32c6"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01) (Audiodeskription)",
+     "maturityContentRating": "FSK12",
+     "mediumTitle": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01) (Audiodeskription)",
+     "publicationService": {
+      "name": "ARD",
+      "id": "b3JnYW5pemF0aW9uX0FSRA"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/items/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg",
+       "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg",
+       "title": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01) (Audiodeskription)",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg",
+       "title": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01) (Audiodeskription)",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01) (Audiodeskription)",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "DGS",
+       "AD"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://daserste.de/babylon-berlin",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ARD",
+       "id": "b3JnYW5pemF0aW9uX0FSRA"
+      },
+      "self": {
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "title": "Babylon Berlin",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Die fünfte und letzte Staffel der Erfolgsserie in der ARD Mediathek.\r\n\r\nDie Auto",
+      "title": "Babylon Berlin"
+     },
+     "type": "ondemand"
+    },
+    {
+     "availableTo": "2027-09-10T03:30:00Z",
+     "binaryFeatures": [
+      "AD",
+      "UT"
+     ],
+     "broadcastedOn": "2026-09-19T18:55:00Z",
+     "coreAssetType": "EPISODE",
+     "duration": 2474,
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg",
+     "images": {
+      "aspect16x9": {
+       "title": "Babylon Berlin, Staffel 5, Folge 2",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:ab9cee3ddabe0686?w={width}&ch=3408512117168b64"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02) (Audiodeskription)",
+     "maturityContentRating": "FSK12",
+     "mediumTitle": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02) (Audiodeskription)",
+     "publicationService": {
+      "name": "ARD",
+      "id": "b3JnYW5pemF0aW9uX0FSRA"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/items/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg",
+       "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg",
+       "title": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02) (Audiodeskription)",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg",
+       "title": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02) (Audiodeskription)",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02) (Audiodeskription)",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "DGS",
+       "AD"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://daserste.de/babylon-berlin",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ARD",
+       "id": "b3JnYW5pemF0aW9uX0FSRA"
+      },
+      "self": {
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "title": "Babylon Berlin",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Die fünfte und letzte Staffel der Erfolgsserie in der ARD Mediathek.\r\n\r\nDie Auto",
+      "title": "Babylon Berlin"
+     },
+     "type": "ondemand"
+    }
+   ],
+   "compilationType": "itemsOfSeason",
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 48,
+    "totalElements": 10
+   },
+   "isChildContent": false,
+   "binaryFeatures": [
+    "AD"
+   ],
+   "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/asset/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu?pageNumber=0&pageSize=48&embedded=true&seasoned=true&seasonNumber=5&withAudiodescription=true&withOriginalWithSubtitle=false&withOriginalversion=false&single=false",
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+     "title": "Staffel 5 mit Audiodeskription",
+     "type": "application/vnd.ard.widget+json"
+    }
+   },
+   "seasonNumber": "5",
+   "size": "m",
+   "title": "Staffel 5 mit Audiodeskription",
+   "type": "gridlist",
+   "withAudiodescription": true,
+   "withOriginalWithSubtitle": false
+  },
+  {
+   "teasers": [
+    {
+     "availableTo": "2028-09-09T03:00:00Z",
+     "binaryFeatures": [
+      "DGS",
+      "AD",
+      "UT"
+     ],
+     "broadcastedOn": "2026-09-21T20:49:18Z",
+     "coreAssetType": "EPISODE",
+     "duration": 2659,
+     "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvZ2ViYWVyZGVuc3ByYWNoZQ",
+     "images": {
+      "aspect16x9": {
+       "title": "Auf dieser Collage sieht man im Hintergrund den brennenden Reichstag im März 193",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:6bd0a80e96c6008e?w={width}&ch=5c55ecaa31ae63ac"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (mit Gebärdensprache)",
+     "maturityContentRating": "FSK12",
+     "mediumTitle": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (mit Gebärdensprache)",
+     "publicationService": {
+      "name": "SWR",
+      "id": "b3JnYW5pemF0aW9uX1NXUg"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/swr/items/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvZ2ViYWVyZGVuc3ByYWNoZQ",
+       "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvZ2ViYWVyZGVuc3ByYWNoZQ",
+       "title": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (mit Gebärdensprache)",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/swr/item/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvZ2ViYWVyZGVuc3ByYWNoZQ?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvZ2ViYWVyZGVuc3ByYWNoZQ",
+       "title": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (mit Gebärdensprache)",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (mit Gebärdensprache)",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "DGS",
+       "AD"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://daserste.de/babylon-berlin",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ARD",
+       "id": "b3JnYW5pemF0aW9uX0FSRA"
+      },
+      "self": {
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "title": "Babylon Berlin",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Die fünfte und letzte Staffel der Erfolgsserie in der ARD Mediathek.\r\n\r\nDie Auto",
+      "title": "Babylon Berlin"
+     },
+     "type": "ondemand"
+    },
+    {
+     "availableTo": "2028-09-09T03:00:00Z",
+     "binaryFeatures": [
+      "AD",
+      "DGS",
+      "UT"
+     ],
+     "broadcastedOn": "2026-10-08T23:00:00Z",
+     "coreAssetType": "EPISODE",
+     "duration": 2659,
+     "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvYXVkaW9kZXNrcmlwdGlvbg",
+     "images": {
+      "aspect16x9": {
+       "title": "Auf dieser Collage sieht man im Hintergrund den brennenden Reichstag im März 193",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:6bd0a80e96c6008e?w={width}&ch=5c55ecaa31ae63ac"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (Audiodeskription)",
+     "maturityContentRating": "FSK12",
+     "mediumTitle": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (Audiodeskription)",
+     "publicationService": {
+      "name": "SWR",
+      "id": "b3JnYW5pemF0aW9uX1NXUg"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/swr/items/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvYXVkaW9kZXNrcmlwdGlvbg",
+       "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvYXVkaW9kZXNrcmlwdGlvbg",
+       "title": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (Audiodeskription)",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/swr/item/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvYXVkaW9kZXNrcmlwdGlvbg?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvYXVkaW9kZXNrcmlwdGlvbg",
+       "title": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (Audiodeskription)",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (Audiodeskription)",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "DGS",
+       "AD"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://daserste.de/babylon-berlin",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ARD",
+       "id": "b3JnYW5pemF0aW9uX0FSRA"
+      },
+      "self": {
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "title": "Babylon Berlin",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Die fünfte und letzte Staffel der Erfolgsserie in der ARD Mediathek.\r\n\r\nDie Auto",
+      "title": "Babylon Berlin"
+     },
+     "type": "ondemand"
+    },
+    {
+     "availableTo": "2027-09-10T21:59:00Z",
+     "binaryFeatures": [],
+     "broadcastedOn": "2026-09-10T03:30:07.133Z",
+     "coreAssetType": "EXTRA_TRAILER",
+     "duration": 108,
+     "id": "Y3JpZDovL2FyZC5kZS92aWRlby0xNjc3Mg",
+     "images": {
+      "aspect16x9": {
+       "title": "Fünfte und letzte Staffel der Eventserie Gereon Rath (Volker Bruch)",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:7dd2fd77ea16dd86?w={width}&ch=27561f0cf74f6f6b"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Trailer: Babylon Berlin Staffel 5",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "Trailer: Babylon Berlin Staffel 5",
+     "publicationService": {
+      "name": "ARD",
+      "id": "b3JnYW5pemF0aW9uX0FSRA"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/items/Y3JpZDovL2FyZC5kZS92aWRlby0xNjc3Mg",
+       "id": "Y3JpZDovL2FyZC5kZS92aWRlby0xNjc3Mg",
+       "title": "Trailer: Babylon Berlin Staffel 5",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS92aWRlby0xNjc3Mg?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL2FyZC5kZS92aWRlby0xNjc3Mg",
+       "title": "Trailer: Babylon Berlin Staffel 5",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Trailer: Babylon Berlin Staffel 5",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "DGS",
+       "AD"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://daserste.de/babylon-berlin",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ARD",
+       "id": "b3JnYW5pemF0aW9uX0FSRA"
+      },
+      "self": {
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "title": "Babylon Berlin",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Die fünfte und letzte Staffel der Erfolgsserie in der ARD Mediathek.\r\n\r\nDie Auto",
+      "title": "Babylon Berlin"
+     },
+     "type": "ondemand"
+    },
+    {
+     "availableTo": "2027-09-10T03:30:00Z",
+     "binaryFeatures": [
+      "UT",
+      "AD"
+     ],
+     "broadcastedOn": "2026-09-25T22:25:00Z",
+     "coreAssetType": "EPISODE",
+     "duration": 2500,
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzU2NTVlMzExLWVlYzUtNGExYy05OGZiLThmZDA3Mjc3ZTEwMF9nYW56ZVNlbmR1bmc",
+     "images": {
+      "aspect16x9": {
+       "title": "Babylon Berlin, Staffel 5, Folge 8",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:156ec205e8f6f29e?w={width}&ch=1c71a9e15e840fd9"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Folge 8 · Staffel 5 | Babylon Berlin (S05/E08)",
+     "maturityContentRating": "FSK12",
+     "mediumTitle": "Folge 8 · Staffel 5 | Babylon Berlin (S05/E08)",
+     "publicationService": {
+      "name": "ARD",
+      "id": "b3JnYW5pemF0aW9uX0FSRA"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/items/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzU2NTVlMzExLWVlYzUtNGExYy05OGZiLThmZDA3Mjc3ZTEwMF9nYW56ZVNlbmR1bmc",
+       "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzU2NTVlMzExLWVlYzUtNGExYy05OGZiLThmZDA3Mjc3ZTEwMF9nYW56ZVNlbmR1bmc",
+       "title": "Folge 8 · Staffel 5 | Babylon Berlin (S05/E08)",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzU2NTVlMzExLWVlYzUtNGExYy05OGZiLThmZDA3Mjc3ZTEwMF9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzU2NTVlMzExLWVlYzUtNGExYy05OGZiLThmZDA3Mjc3ZTEwMF9nYW56ZVNlbmR1bmc",
+       "title": "Folge 8 · Staffel 5 | Babylon Berlin (S05/E08)",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Folge 8 · Staffel 5 | Babylon Berlin (S05/E08)",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "DGS",
+       "AD"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://daserste.de/babylon-berlin",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ARD",
+       "id": "b3JnYW5pemF0aW9uX0FSRA"
+      },
+      "self": {
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "title": "Babylon Berlin",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Die fünfte und letzte Staffel der Erfolgsserie in der ARD Mediathek.\r\n\r\nDie Auto",
+      "title": "Babylon Berlin"
+     },
+     "type": "ondemand"
+    }
+   ],
+   "compilationType": "itemsOfShow",
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 48,
+    "totalElements": 126
+   },
+   "isChildContent": false,
+   "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/asset/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu?pageNumber=0&pageSize=48&embedded=true&seasoned=false&seasonNumber=&withAudiodescription=false&withOriginalWithSubtitle=false&withOriginalversion=false&single=false",
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+     "title": "Babylon Berlin",
+     "type": "application/vnd.ard.widget+json"
+    }
+   },
+   "size": "m",
+   "title": "Babylon Berlin",
+   "type": "gridlist"
+  }
+ ],
+ "binaryFeatures": [
+  "UT",
+  "DGS",
+  "AD"
+ ],
+ "coreAssetType": "SEASON_SERIES",
+ "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+ "image": {
+  "title": "Babylon Berlin - Die finale Staffel",
+  "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:cfe210e5f8515757?w={width}&ch=e5f1a0c621c933e8"
+ },
+ "images": {
+  "aspect16x9": {
+   "title": "Babylon Berlin - Die finale Staffel",
+   "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:cfe210e5f8515757?w={width}&ch=e5f1a0c621c933e8"
+  }
+ },
+ "isChildContent": false,
+ "publicationService": {
+  "name": "ARD",
+  "id": "b3JnYW5pemF0aW9uX0FSRA"
+ },
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/pages/ard/grouping/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu?embedded=true&seasoned=true&single=false",
+   "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+   "title": "Babylon Berlin",
+   "type": "application/vnd.ard.page+json"
+  }
+ },
+ "synopsis": "Die fünfte und letzte Staffel der Erfolgsserie in der ARD Mediathek.\r\n\r\nDie Auto",
+ "title": "Babylon Berlin"
+}

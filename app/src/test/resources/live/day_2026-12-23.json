@@ -1,0 +1,227 @@
+{
+ "channels": [
+  {
+   "id": "daserste",
+   "timeSlots": [
+    [
+     {
+      "coreTitle": "Auf einmal war es Liebe",
+      "title": "Auf einmal war es Liebe",
+      "synopsis": "Spielfilm Deutschland 2019 \n\nKann es noch einmal so sein wie bei der ersten Lieb",
+      "broadcastedOn": "2026-12-24T03:10:00+01:00",
+      "broadcastEnd": "2026-12-24T04:40:00+01:00",
+      "channel": {
+       "id": "daserste"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:9c3aa6b639072b51/16x9?imwidth=1920&ch=1e7723d3448182ea&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Deutschlandbilder",
+      "title": "Deutschlandbilder",
+      "broadcastedOn": "2026-12-24T04:40:00+01:00",
+      "broadcastEnd": "2026-12-24T04:48:00+01:00",
+      "channel": {
+       "id": "daserste"
+      }
+     },
+     {
+      "coreTitle": "Tagesschau",
+      "title": "Tagesschau",
+      "synopsis": "Die Nachrichten der ARD",
+      "broadcastedOn": "2026-12-24T04:48:00+01:00",
+      "broadcastEnd": "2026-12-24T04:50:00+01:00",
+      "channel": {
+       "id": "daserste"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://programm-api.ard.de/images/MjAyMy0wOS0xMQ==/64ff4990359aef000973c01b_1719487229127.jpg?w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Brisant",
+      "title": "Brisant",
+      "synopsis": "+++ Geschenke, Tanne und Festtagsbraten: Wie Weihnachten auf den letzten Drücker",
+      "broadcastedOn": "2026-12-24T04:50:00+01:00",
+      "broadcastEnd": "2026-12-24T05:30:00+01:00",
+      "channel": {
+       "id": "daserste"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:ab7802f24ab2dd6d/16x9?imwidth=1920&ch=8e8f8b255c4b7579&w={width}"
+       }
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ndr",
+   "timeSlots": [
+    [
+     {
+      "coreTitle": "Nordmagazin",
+      "title": "Nordmagazin",
+      "synopsis": "Unser Land in 30 Minuten: Regionale Information und Unterhaltung aus Mecklenburg-Vorpommern jeden Abend um 19:30 Uhr.",
+      "broadcastedOn": "2026-12-23T19:30:00+01:00",
+      "broadcastEnd": "2026-12-23T20:00:00+01:00",
+      "channel": {
+       "id": "ndrmvp"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:edc6a34702768dd7/16x9?imwidth=1920&ch=07a01805c17afa84&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Hamburg Journal",
+      "title": "Hamburg Journal",
+      "synopsis": "Das Hamburg Journal informiert über das öffentliche Geschehen, politische Ereignisse und das kulturelle Leben der Stadt.",
+      "broadcastedOn": "2026-12-23T19:30:00+01:00",
+      "broadcastEnd": "2026-12-23T20:00:00+01:00",
+      "channel": {
+       "id": "ndrhh"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:d68f0681d52dc7e7/16x9?imwidth=1920&ch=aa6ff3728e89f3aa&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Hallo Niedersachsen",
+      "title": "Hallo Niedersachsen",
+      "synopsis": "Bei Hallo Niedersachsen um 19:30 Uhr erfahren Sie alles, was am Tag in Niedersachsen los war.",
+      "broadcastedOn": "2026-12-23T19:30:00+01:00",
+      "broadcastEnd": "2026-12-23T20:00:00+01:00",
+      "channel": {
+       "id": "ndrnds"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:cd47771c9a59a264/16x9?imwidth=1920&ch=5d1e1d75d9d37fd6&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Schleswig-Holstein Magazin",
+      "title": "Schleswig-Holstein Magazin",
+      "synopsis": "Hier erfahren Sie, was sich am Tage zwischen Nord- und Ostsee ereignet hat.",
+      "broadcastedOn": "2026-12-23T19:30:00+01:00",
+      "broadcastEnd": "2026-12-23T20:00:00+01:00",
+      "channel": {
+       "id": "ndrsh"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2301fc343d284207/16x9?imwidth=1920&ch=dbf119cc3ae32d55&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Tagesschau",
+      "title": "Tagesschau",
+      "synopsis": "US-Präsident Trump empfängt erstmals neuen israelischen Ministerpräsidenten Eise",
+      "broadcastedOn": "2026-12-23T20:00:00+01:00",
+      "broadcastEnd": "2026-12-23T20:15:00+01:00",
+      "channel": {
+       "id": "ndr"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:a065338d4b01dd01/16x9?imwidth=1920&ch=113c1bf96dea4b87&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Die Kanzlei - Weites Land",
+      "title": "Die Kanzlei - Weites Land",
+      "synopsis": "Spielfilm Deutschland 2025\n\nZeit für Entspannung: Die Anwältin Isabel von Brede",
+      "broadcastedOn": "2026-12-23T20:15:00+01:00",
+      "broadcastEnd": "2026-12-23T21:45:00+01:00",
+      "channel": {
+       "id": "ndr"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:28bce8b53f37b636/16x9?imwidth=1920&ch=b67ba0e1371f4a6d&w={width}"
+       }
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "swr",
+   "timeSlots": [
+    [
+     {
+      "coreTitle": "SWR Aktuell Baden-Württemberg",
+      "title": "SWR Aktuell Baden-Württemberg",
+      "synopsis": "Nachrichten aus Baden-Württemberg.",
+      "broadcastedOn": "2026-12-23T19:30:00+01:00",
+      "broadcastEnd": "2026-12-23T19:57:00+01:00",
+      "channel": {
+       "id": "swrbw"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:b701489955322584/16x9?imwidth=1920&ch=f1ba8b004458fa39&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "SWR Aktuell Rheinland-Pfalz",
+      "title": "SWR Aktuell Rheinland-Pfalz",
+      "synopsis": "Nachrichten aus Rheinland-Pfalz.",
+      "broadcastedOn": "2026-12-23T19:30:00+01:00",
+      "broadcastEnd": "2026-12-23T19:57:00+01:00",
+      "channel": {
+       "id": "swrrp"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:d211302d10a5029f/16x9?imwidth=1920&ch=36f0373964b3784d&w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Baden-Württemberg Wetter",
+      "title": "Baden-Württemberg Wetter",
+      "broadcastedOn": "2026-12-23T19:57:00+01:00",
+      "broadcastEnd": "2026-12-23T20:00:00+01:00",
+      "channel": {
+       "id": "swrbw"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://programm-api.ard.de/images/MjAyNS0wNS0wNw==/681b4bcd244c85e9e7f5835b_1746619375510.jpg?w={width}"
+       }
+      }
+     },
+     {
+      "coreTitle": "Rheinland-Pfalz Wetter",
+      "title": "Rheinland-Pfalz Wetter",
+      "broadcastedOn": "2026-12-23T19:57:00+01:00",
+      "broadcastEnd": "2026-12-23T20:00:00+01:00",
+      "channel": {
+       "id": "swrrp"
+      },
+      "images": {
+       "aspect16x9": {
+        "src": "https://programm-api.ard.de/images/MjAyMy0wOS0xMg==/65008c76e11ed200081632ab_1694535445892.jpg?w={width}"
+       }
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

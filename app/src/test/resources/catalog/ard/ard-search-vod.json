@@ -1,0 +1,211 @@
+{
+ "teasers": [
+  {
+   "availableTo": "2028-09-29T01:30:00Z",
+   "binaryFeatures": [
+    "UT"
+   ],
+   "broadcastedOn": "2027-01-20T00:40:00Z",
+   "coreAssetType": "EPISODE",
+   "duration": 1710,
+   "id": "Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc",
+   "images": {
+    "aspect16x9": {
+     "title": "Ladendetektive Ali (links) und Richie (rechts) arbeiten seit 15 Jahren zusammen.",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:5e4df20a9ce18a87?w={width}&ch=f3744ef3d7b4a579"
+    }
+   },
+   "isChildContent": false,
+   "longTitle": "Tatort Supermarkt – Detektive im Einsatz",
+   "maturityContentRating": "NONE",
+   "mediumTitle": "Tatort Supermarkt – Detektive im Einsatz",
+   "publicationService": {
+    "name": "NDR",
+    "id": "b3JnYW5pemF0aW9uX05EUg"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/ndr/items/Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc",
+     "id": "Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc",
+     "title": "Tatort Supermarkt – Detektive im Einsatz",
+     "type": "application/vnd.ard.teaser+json"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/ndr/item/Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+     "id": "Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc",
+     "title": "Tatort Supermarkt – Detektive im Einsatz",
+     "type": "application/vnd.ard.page+json"
+    }
+   },
+   "shortTitle": "Tatort Supermarkt – Detektive im Einsatz",
+   "show": {
+    "binaryFeatures": [
+     "UT"
+    ],
+    "coreAssetType": "INFINITE_SERIES",
+    "id": "crid://ndr.de/1318",
+    "images": {},
+    "isChildContent": false,
+    "publisher": {
+     "name": "NDR",
+     "id": "b3JnYW5pemF0aW9uX05EUg"
+    },
+    "self": {
+     "id": "Y3JpZDovL25kci5kZS8xMzE4",
+     "title": "Die Nordreportage",
+     "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL25kci5kZS8xMzE4",
+     "type": "application/vnd.ard.grouping+json"
+    },
+    "synopsis": "Ob Rettungsdienst, Polizei, Handwerk, Landwirtschaft oder Schiffbau: Die Nordrep",
+    "title": "Die Nordreportage"
+   },
+   "type": "ondemand"
+  },
+  {
+   "availableTo": "2027-07-28T18:15:00Z",
+   "binaryFeatures": [
+    "UT",
+    "AD"
+   ],
+   "broadcastedOn": "2027-01-12T19:15:00Z",
+   "coreAssetType": "EPISODE",
+   "duration": 5321,
+   "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3",
+   "images": {
+    "aspect16x9": {
+     "title": "TATORT: MORD IST DIE BESTE MEDIZIN",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:06d1a4b16ee817bf?w={width}&ch=39303bc62aee4545"
+    }
+   },
+   "isChildContent": false,
+   "longTitle": "Mord ist die beste Medizin (2014)",
+   "maturityContentRating": "FSK12",
+   "mediumTitle": "Mord ist die beste Medizin (2014)",
+   "publicationService": {
+    "name": "WDR",
+    "id": "b3JnYW5pemF0aW9uX1dEUg"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/wdr/items/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3",
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3",
+     "title": "Mord ist die beste Medizin (2014)",
+     "type": "application/vnd.ard.teaser+json"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/wdr/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3?devicetype=pc&embedded=true",
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3",
+     "title": "Mord ist die beste Medizin (2014)",
+     "type": "application/vnd.ard.page+json"
+    }
+   },
+   "shortTitle": "Mord ist die beste Medizin (2014)",
+   "show": {
+    "binaryFeatures": [
+     "UT",
+     "DGS",
+     "AD"
+    ],
+    "coreAssetType": "INFINITE_SERIES",
+    "id": "crid://daserste.de/tatort",
+    "images": {},
+    "isChildContent": false,
+    "publisher": {
+     "name": "ARD",
+     "id": "b3JnYW5pemF0aW9uX0FSRA"
+    },
+    "self": {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "title": "Tatort",
+     "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "type": "application/vnd.ard.grouping+json"
+    },
+    "synopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedl",
+    "title": "Tatort"
+   },
+   "type": "ondemand"
+  },
+  {
+   "availableTo": "2027-07-28T18:15:00Z",
+   "binaryFeatures": [
+    "AD",
+    "UT"
+   ],
+   "broadcastedOn": "2027-01-12T19:15:00Z",
+   "coreAssetType": "EPISODE",
+   "duration": 5321,
+   "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24",
+   "images": {
+    "aspect16x9": {
+     "title": "TATORT: MORD IST DIE BESTE MEDIZIN",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:06d1a4b16ee817bf?w={width}&ch=39303bc62aee4545"
+    }
+   },
+   "isChildContent": false,
+   "longTitle": "Mord ist die beste Medizin (2014) (Audiodeskription)",
+   "maturityContentRating": "FSK12",
+   "mediumTitle": "Mord ist die beste Medizin (2014) (Audiodeskription)",
+   "publicationService": {
+    "name": "WDR",
+    "id": "b3JnYW5pemF0aW9uX1dEUg"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/wdr/items/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24",
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24",
+     "title": "Mord ist die beste Medizin (2014) (Audiodeskription)",
+     "type": "application/vnd.ard.teaser+json"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/wdr/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24?devicetype=pc&embedded=true",
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24",
+     "title": "Mord ist die beste Medizin (2014) (Audiodeskription)",
+     "type": "application/vnd.ard.page+json"
+    }
+   },
+   "shortTitle": "Mord ist die beste Medizin (2014) (Audiodeskription)",
+   "show": {
+    "binaryFeatures": [
+     "UT",
+     "DGS",
+     "AD"
+    ],
+    "coreAssetType": "INFINITE_SERIES",
+    "id": "crid://daserste.de/tatort",
+    "images": {},
+    "isChildContent": false,
+    "publisher": {
+     "name": "ARD",
+     "id": "b3JnYW5pemF0aW9uX0FSRA"
+    },
+    "self": {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "title": "Tatort",
+     "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "type": "application/vnd.ard.grouping+json"
+    },
+    "synopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedl",
+    "title": "Tatort"
+   },
+   "type": "ondemand"
+  }
+ ],
+ "pagination": {
+  "pageNumber": 0,
+  "pageSize": 3,
+  "totalElements": 2145
+ },
+ "isChildContent": false,
+ "id": "U2VhcmNoQ29tcGlsYXRpb25XaWRnZXQ6IEFSRHRhdG9ydA",
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/search/vod?searchString=tatort&pageNumber=0&pageSize=3&embedded=true",
+   "id": "U2VhcmNoQ29tcGlsYXRpb25XaWRnZXQ6IEFSRHRhdG9ydA",
+   "title": "SearchCompilationWidget:tatort",
+   "type": "application/vnd.ard.widget+json"
+  }
+ },
+ "size": "m",
+ "title": "SearchCompilationWidget:tatort",
+ "type": "gridlist"
+}

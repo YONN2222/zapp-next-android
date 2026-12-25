@@ -1,0 +1,73 @@
+{
+ "attributes": {
+  "fsk": {
+   "value": "none"
+  },
+  "geoLocation": {
+   "value": "dach"
+  },
+  "start": {
+   "value": "2026-01-01T00:00:00+01:00"
+  },
+  "type": {
+   "value": "live247"
+  }
+ },
+ "captions": [],
+ "description": "204 24/7 3sat - DACH Geolocation: DACH",
+ "id": "247onAir-204",
+ "playerId": "ZDF.Exozet/1.0/mediathek.zdf.de",
+ "priorityList": [
+  {
+   "formitaeten": [
+    {
+     "facets": [
+      "https"
+     ],
+     "mimeType": "application/x-mpegURL",
+     "qualities": [
+      {
+       "audio": {
+        "tracks": [
+         {
+          "class": "main",
+          "language": "deu",
+          "uri": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8"
+         }
+        ]
+       },
+       "quality": "auto"
+      },
+      {
+       "audio": {
+        "tracks": [
+         {
+          "class": "main",
+          "language": "deu",
+          "uri": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8"
+         }
+        ]
+       },
+       "quality": "veryhigh"
+      },
+      {
+       "audio": {
+        "tracks": [
+         {
+          "class": "main",
+          "language": "deu",
+          "uri": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/med/master.m3u8"
+         }
+        ]
+       },
+       "quality": "med"
+      }
+     ],
+     "type": "h264_aac_ts_http_m3u8_http"
+    }
+   ]
+  }
+ ],
+ "self": "/tmd/2/{playerId}/live/ptmd/247onAir-204",
+ "version": "1"
+}

@@ -1,0 +1,122 @@
+{
+ "widgets": [
+  {
+   "mediaCollection": {
+    "embedded": {
+     "id": "urn:ard:publication:a9c685997ff432df",
+     "meta": {
+      "images": [
+       {
+        "kind": "preview",
+        "url": "https://api.ardmediathek.de/image-service/images/urn:ard:image:191dd672c8539743?w=960&ch=4cdde9caf4c230ea",
+        "title": "Für eine Handvoll Dollar"
+       }
+      ],
+      "durationSeconds": 5742,
+      "maturityContentRating": {
+       "kind": "other",
+       "age": 16,
+       "isBlocked": false
+      },
+      "title": "Für eine Handvoll Dollar",
+      "seriesTitle": "3sat Filmkultur",
+      "synopsis": "In einem kleinen Ort in New Mexico leiden die Bürger unter zwei rivalisierenden",
+      "publicationService": {
+       "name": "3sat"
+      }
+     },
+     "streams": [
+      {
+       "media": [
+        {
+         "url": "https://br-vod.ard-mcdn.de/i/geo/0f/30/0f30ccf5-366a-4f66-9ce4-08ffd54ec52f/0f30ccf5-366a-4f66-9ce4-08ffd54ec52f_,HD,C,A,X,E,.mp4.csmil/master.m3u8?__b__=200",
+         "mimeType": "application/vnd.apple.mpegurl",
+         "audios": [
+          {
+           "kind": "standard",
+           "languageCode": "deu"
+          }
+         ],
+         "maxHResolutionPx": 1920,
+         "subtitles": []
+        },
+        {
+         "url": "https://cdn-storage.br.de/geo/0f/30/0f30ccf5-366a-4f66-9ce4-08ffd54ec52f/0f30ccf5-366a-4f66-9ce4-08ffd54ec52f_E.mp4",
+         "mimeType": "video/mp4",
+         "audios": [
+          {
+           "kind": "standard",
+           "languageCode": "deu"
+          }
+         ],
+         "maxHResolutionPx": 640,
+         "subtitles": []
+        }
+       ],
+       "kind": "main"
+      }
+     ],
+     "isGeoBlocked": true,
+     "subtitles": []
+    },
+    "href": "https://api.ardmediathek.de/page-gateway/mediacollectionv6/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wZjMwY2NmNS0zNjZhLTRmNjYtOWNlNC0wOGZmZDU0ZWM1MmZfb25saW5lYnJvYWRjYXN0?isTv=false"
+   },
+   "isChildContent": false,
+   "binaryFeatures": [
+    "OV"
+   ],
+   "availableTo": "2027-01-22T18:46:37Z",
+   "blockedByFsk": false,
+   "broadcastedOn": "2026-12-25T22:40:00Z",
+   "geoblocked": false,
+   "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wZjMwY2NmNS0zNjZhLTRmNjYtOWNlNC0wOGZmZDU0ZWM1MmZfb25saW5lYnJvYWRjYXN0",
+   "image": {
+    "title": "Für eine Handvoll Dollar",
+    "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:191dd672c8539743?w={width}&ch=4cdde9caf4c230ea"
+   },
+   "maturityContentRating": "FSK16",
+   "pagination": null,
+   "publicationService": {
+    "name": "3sat",
+    "id": "b3JnYW5pemF0aW9uXzNzYXQ"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/3sat/editorials/player_on_demand_widget_3sat/item/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wZjMwY2NmNS0zNjZhLTRmNjYtOWNlNC0wOGZmZDU0ZWM1MmZfb25saW5lYnJvYWRjYXN0?pageNumber=0&pageSize=100&embedded=true",
+     "id": "player_on_demand_widget_3sat",
+     "title": "Für eine Handvoll Dollar",
+     "type": "application/vnd.ard.widget+json"
+    }
+   },
+   "show": {
+    "binaryFeatures": [
+     "OV"
+    ],
+    "coreAssetType": "INFINITE_SERIES",
+    "id": "Y3JpZDovL2RyZWlzYXQuZGUvZmlsbWt1bHR1cg",
+    "image": {
+     "title": "Filmkultur",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a5ee872a140a244d?w={width}&ch=0f5c7d308ff0a717"
+    },
+    "isChildContent": false,
+    "title": "3sat Filmkultur"
+   },
+   "synopsis": "In einem kleinen Ort in New Mexico leiden die Bürger unter zwei rivalisierenden",
+   "title": "Für eine Handvoll Dollar",
+   "type": "player_ondemand"
+  }
+ ],
+ "coreAssetType": "EPISODE",
+ "fskRating": "FSK16",
+ "id": "player_ondemand-page-3sat",
+ "isChildContent": false,
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/pages/3sat/item/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wZjMwY2NmNS0zNjZhLTRmNjYtOWNlNC0wOGZmZDU0ZWM1MmZfb25saW5lYnJvYWRjYXN0?embedded=true",
+   "id": "player_ondemand-page-3sat",
+   "title": "Für eine Handvoll Dollar",
+   "type": "application/vnd.ard.page+json"
+  }
+ },
+ "title": "Für eine Handvoll Dollar"
+}

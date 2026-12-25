@@ -1,0 +1,88 @@
+{
+ "widgets": [
+  {
+   "teasers": [],
+   "compilationType": "editorial",
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalElements": 15
+   },
+   "isChildContent": false,
+   "id": "3JvraZLz6r8E9VJOSjxe0m:1065155412748070801",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/3JvraZLz6r8E9VJOSjxe0m%3A1065155412748070801?pageNumber=0&pageSize=100&embedded=false",
+     "id": "3JvraZLz6r8E9VJOSjxe0m:1065155412748070801",
+     "title": "Navigation",
+     "type": "application/vnd.ard.widget+json"
+    }
+   },
+   "size": "m",
+   "title": "Navigation",
+   "type": "top_navigation"
+  },
+  {
+   "teasers": [],
+   "compilationType": "editorial",
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalElements": 35
+   },
+   "isChildContent": false,
+   "id": "3JvraZLz6r8E9VJOSjxe0m:3945748791191973508",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/3JvraZLz6r8E9VJOSjxe0m%3A3945748791191973508?pageNumber=0&pageSize=100&embedded=false",
+     "id": "3JvraZLz6r8E9VJOSjxe0m:3945748791191973508",
+     "title": "Spannende Dokus und Reportagen",
+     "type": "application/vnd.ard.widget+json"
+    }
+   },
+   "size": "m",
+   "title": "Spannende Dokus und Reportagen",
+   "type": "gridlist"
+  },
+  {
+   "teasers": [],
+   "compilationType": "editorial",
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalElements": 20
+   },
+   "isChildContent": false,
+   "id": "3JvraZLz6r8E9VJOSjxe0m:-2281737103933746213",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/3JvraZLz6r8E9VJOSjxe0m%3A-2281737103933746213?pageNumber=0&pageSize=100&embedded=false",
+     "id": "3JvraZLz6r8E9VJOSjxe0m:-2281737103933746213",
+     "title": "Unsere besten Dokuserien",
+     "type": "application/vnd.ard.widget+json"
+    }
+   },
+   "size": "m",
+   "title": "Unsere besten Dokuserien",
+   "type": "gridlist"
+  }
+ ],
+ "isChildContent": false,
+ "description": "Von spannenden Menschen, den besten Reise- und Tierdokus bis hin zu Diskursen un",
+ "id": "3JvraZLz6r8E9VJOSjxe0m",
+ "images": {
+  "aspect16x9": {
+   "title": "Rubrik Dokus & Reportagen",
+   "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:80250e747cb03688?ch=388adcb7af7b056f&w={width}"
+  }
+ },
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/pages/ard/editorial/dokus?embedded=false",
+   "id": "3JvraZLz6r8E9VJOSjxe0m",
+   "title": "Aktuelle Dokus und Reportagen der ARD",
+   "type": "application/vnd.ard.page+json"
+  }
+ },
+ "title": "Aktuelle Dokus und Reportagen der ARD"
+}

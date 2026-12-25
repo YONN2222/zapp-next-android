@@ -1,0 +1,341 @@
+{
+ "widgets": [
+  {
+   "teasers": [
+    {
+     "availableTo": "2027-01-02T19:15:00Z",
+     "binaryFeatures": [
+      "UT"
+     ],
+     "broadcastedOn": "2026-12-08T19:15:00Z",
+     "coreAssetType": "EPISODE",
+     "duration": 5285,
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzZlNTVkYzUtZGM0Mi00MTRmLTg1MDEtYWZkN2Q4YmQ0YWI4",
+     "images": {
+      "aspect16x9": {
+       "title": "Sherlock (S01/E01)",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:cb93ea28b78bcea1?w={width}&ch=263128769360621f"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Folge 1: Ein Fall von Pink (S01/E01)",
+     "maturityContentRating": "FSK12",
+     "mediumTitle": "Folge 1: Ein Fall von Pink (S01/E01)",
+     "publicationService": {
+      "name": "ONE",
+      "id": "b3JnYW5pemF0aW9uX09ORQ"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/one/items/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzZlNTVkYzUtZGM0Mi00MTRmLTg1MDEtYWZkN2Q4YmQ0YWI4",
+       "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzZlNTVkYzUtZGM0Mi00MTRmLTg1MDEtYWZkN2Q4YmQ0YWI4",
+       "title": "Folge 1: Ein Fall von Pink (S01/E01)",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/one/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzZlNTVkYzUtZGM0Mi00MTRmLTg1MDEtYWZkN2Q4YmQ0YWI4?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzZlNTVkYzUtZGM0Mi00MTRmLTg1MDEtYWZkN2Q4YmQ0YWI4",
+       "title": "Folge 1: Ein Fall von Pink (S01/E01)",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Folge 1: Ein Fall von Pink (S01/E01)",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "OV"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://wdr.de/one/sherlock",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ONE",
+       "id": "b3JnYW5pemF0aW9uX09ORQ"
+      },
+      "self": {
+       "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+       "title": "Sherlock",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Alle Folgen der Crime-Serie über Sherlock Holmes im Stream: Benedict Cumberbatch",
+      "title": "Sherlock"
+     },
+     "type": "ondemand"
+    },
+    {
+     "availableTo": "2027-01-02T20:40:00Z",
+     "binaryFeatures": [
+      "UT"
+     ],
+     "broadcastedOn": "2026-12-08T20:40:00Z",
+     "coreAssetType": "EPISODE",
+     "duration": 5307,
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWU1ZDYxNDgtMWZkMC00NzhiLTlhM2MtNDFlMWJlMDhiY2Jk",
+     "images": {
+      "aspect16x9": {
+       "title": "Sherlock (S01/E02) - Der blinde Banker",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:6c1f84dcf2c8f5a7?w={width}&ch=b8441a3cf7e15909"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Folge 2: Der blinde Banker (S01/E02)",
+     "maturityContentRating": "FSK12",
+     "mediumTitle": "Folge 2: Der blinde Banker (S01/E02)",
+     "publicationService": {
+      "name": "ONE",
+      "id": "b3JnYW5pemF0aW9uX09ORQ"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/one/items/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWU1ZDYxNDgtMWZkMC00NzhiLTlhM2MtNDFlMWJlMDhiY2Jk",
+       "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWU1ZDYxNDgtMWZkMC00NzhiLTlhM2MtNDFlMWJlMDhiY2Jk",
+       "title": "Folge 2: Der blinde Banker (S01/E02)",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/one/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWU1ZDYxNDgtMWZkMC00NzhiLTlhM2MtNDFlMWJlMDhiY2Jk?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWU1ZDYxNDgtMWZkMC00NzhiLTlhM2MtNDFlMWJlMDhiY2Jk",
+       "title": "Folge 2: Der blinde Banker (S01/E02)",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Folge 2: Der blinde Banker (S01/E02)",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "OV"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://wdr.de/one/sherlock",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ONE",
+       "id": "b3JnYW5pemF0aW9uX09ORQ"
+      },
+      "self": {
+       "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+       "title": "Sherlock",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Alle Folgen der Crime-Serie über Sherlock Holmes im Stream: Benedict Cumberbatch",
+      "title": "Sherlock"
+     },
+     "type": "ondemand"
+    }
+   ],
+   "compilationType": "itemsOfSeason",
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 48,
+    "totalElements": 3
+   },
+   "isChildContent": false,
+   "binaryFeatures": [],
+   "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/one/asset/Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s?pageNumber=0&pageSize=48&embedded=true&seasoned=true&seasonNumber=1&withAudiodescription=false&withOriginalWithSubtitle=false&withOriginalversion=false&single=false",
+     "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+     "title": "Staffel 1",
+     "type": "application/vnd.ard.widget+json"
+    }
+   },
+   "seasonNumber": "1",
+   "size": "m",
+   "title": "Staffel 1",
+   "type": "gridlist",
+   "withAudiodescription": false,
+   "withOriginalWithSubtitle": false
+  },
+  {
+   "teasers": [
+    {
+     "availableTo": "2027-01-02T19:15:00Z",
+     "binaryFeatures": [
+      "OV",
+      "UT"
+     ],
+     "broadcastedOn": "2026-12-08T19:15:00Z",
+     "coreAssetType": "EXTRA_BONUS_CONTENT",
+     "duration": 5285,
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYzZlY2FlZDItNWZiYS00MjM0LWJkN2UtYTk4YTUyYTBjMGI0",
+     "images": {
+      "aspect16x9": {
+       "title": "Sherlock (S01/E01) - OV",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:85559c6da3aa5012?w={width}&ch=cb797cfa568a54cd"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Folge 1: Ein Fall von Pink (S01/E01) - (Originalversion)",
+     "maturityContentRating": "FSK12",
+     "mediumTitle": "Folge 1: Ein Fall von Pink (S01/E01) - (Originalversion)",
+     "publicationService": {
+      "name": "ONE",
+      "id": "b3JnYW5pemF0aW9uX09ORQ"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/one/items/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYzZlY2FlZDItNWZiYS00MjM0LWJkN2UtYTk4YTUyYTBjMGI0",
+       "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYzZlY2FlZDItNWZiYS00MjM0LWJkN2UtYTk4YTUyYTBjMGI0",
+       "title": "Folge 1: Ein Fall von Pink (S01/E01) - (Originalversion)",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/one/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYzZlY2FlZDItNWZiYS00MjM0LWJkN2UtYTk4YTUyYTBjMGI0?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYzZlY2FlZDItNWZiYS00MjM0LWJkN2UtYTk4YTUyYTBjMGI0",
+       "title": "Folge 1: Ein Fall von Pink (S01/E01) - (Originalversion)",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Folge 1: Ein Fall von Pink (S01/E01) - (Originalversion)",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "OV"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://wdr.de/one/sherlock",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ONE",
+       "id": "b3JnYW5pemF0aW9uX09ORQ"
+      },
+      "self": {
+       "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+       "title": "Sherlock",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Alle Folgen der Crime-Serie über Sherlock Holmes im Stream: Benedict Cumberbatch",
+      "title": "Sherlock"
+     },
+     "type": "ondemand"
+    },
+    {
+     "availableTo": "2027-01-02T20:40:00Z",
+     "binaryFeatures": [
+      "OV",
+      "UT"
+     ],
+     "broadcastedOn": "2026-12-08T20:40:00Z",
+     "coreAssetType": "EXTRA_BONUS_CONTENT",
+     "duration": 5307,
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2EwYTQ2NWQtMGFhNi00MTUwLWFiNzctODQ2YzVhODc1NTI0",
+     "images": {
+      "aspect16x9": {
+       "title": "Sherlock (S01/E02) - OV - Der blinde Banker",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c3baf668ce535c76?w={width}&ch=03e4d4f0995f66a4"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Folge 2: Der blinde Banker (S01/E02) - (Originalversion)",
+     "maturityContentRating": "FSK12",
+     "mediumTitle": "Folge 2: Der blinde Banker (S01/E02) - (Originalversion)",
+     "publicationService": {
+      "name": "ONE",
+      "id": "b3JnYW5pemF0aW9uX09ORQ"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/one/items/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2EwYTQ2NWQtMGFhNi00MTUwLWFiNzctODQ2YzVhODc1NTI0",
+       "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2EwYTQ2NWQtMGFhNi00MTUwLWFiNzctODQ2YzVhODc1NTI0",
+       "title": "Folge 2: Der blinde Banker (S01/E02) - (Originalversion)",
+       "type": "application/vnd.ard.teaser+json"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/one/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2EwYTQ2NWQtMGFhNi00MTUwLWFiNzctODQ2YzVhODc1NTI0?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2EwYTQ2NWQtMGFhNi00MTUwLWFiNzctODQ2YzVhODc1NTI0",
+       "title": "Folge 2: Der blinde Banker (S01/E02) - (Originalversion)",
+       "type": "application/vnd.ard.page+json"
+      }
+     },
+     "shortTitle": "Folge 2: Der blinde Banker (S01/E02) - (Originalversion)",
+     "show": {
+      "binaryFeatures": [
+       "UT",
+       "OV"
+      ],
+      "coreAssetType": "SEASON_SERIES",
+      "id": "crid://wdr.de/one/sherlock",
+      "images": {},
+      "isChildContent": false,
+      "publisher": {
+       "name": "ONE",
+       "id": "b3JnYW5pemF0aW9uX09ORQ"
+      },
+      "self": {
+       "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+       "title": "Sherlock",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "synopsis": "Alle Folgen der Crime-Serie über Sherlock Holmes im Stream: Benedict Cumberbatch",
+      "title": "Sherlock"
+     },
+     "type": "ondemand"
+    }
+   ],
+   "compilationType": "itemsOfSeason",
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 48,
+    "totalElements": 3
+   },
+   "isChildContent": false,
+   "binaryFeatures": [
+    "OV"
+   ],
+   "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/one/asset/Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s?pageNumber=0&pageSize=48&embedded=true&seasoned=true&seasonNumber=1&withAudiodescription=false&withOriginalWithSubtitle=false&withOriginalversion=true&single=false",
+     "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+     "title": "Staffel 1 Originalversion",
+     "type": "application/vnd.ard.widget+json"
+    }
+   },
+   "seasonNumber": "1",
+   "size": "m",
+   "title": "Staffel 1 Originalversion",
+   "type": "gridlist",
+   "withAudiodescription": false,
+   "withOriginalWithSubtitle": false
+  }
+ ],
+ "binaryFeatures": [
+  "UT",
+  "OV"
+ ],
+ "coreAssetType": "SEASON_SERIES",
+ "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+ "image": {
+  "title": "Sherlock",
+  "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:8aa87fd68b33f299?w={width}&ch=74b29160938a446e"
+ },
+ "images": {
+  "aspect16x9": {
+   "title": "Sherlock",
+   "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:8aa87fd68b33f299?w={width}&ch=74b29160938a446e"
+  }
+ },
+ "isChildContent": false,
+ "publicationService": {
+  "name": "ONE",
+  "id": "b3JnYW5pemF0aW9uX09ORQ"
+ },
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/pages/one/grouping/Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s?embedded=true&seasoned=true&single=false",
+   "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+   "title": "Sherlock",
+   "type": "application/vnd.ard.page+json"
+  }
+ },
+ "synopsis": "Alle Folgen der Crime-Serie über Sherlock Holmes im Stream: Benedict Cumberbatch",
+ "title": "Sherlock"
+}
