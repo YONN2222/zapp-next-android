@@ -23,7 +23,7 @@ import com.yonn2222.zapp.ui.theme.isTelevision
 import org.joda.time.DateTime
 import org.koin.compose.koinInject
 
-/** Everything about a show. A running one can be watched, for a later one the user can get a reminder. */
+/** Everything about a show. Its channel can always be watched, for a later show the user can get a reminder. */
 @Composable
 fun ProgramShowPanel(channel: ChannelModel, show: ProgramShow, now: DateTime, onDismiss: () -> Unit) {
 	val play = playChannel()
@@ -39,18 +39,17 @@ fun ProgramShowPanel(channel: ChannelModel, show: ProgramShow, now: DateTime, on
 				R.string.program_show_facts, formatDate(start), formatTime(start), formatTime(end), channel.name
 			)
 		)
-		if (show.isRunning(now)) {
-			PanelAction(
-				text = stringResource(R.string.watch_live),
-				icon = R.drawable.lucide_play,
-				onClick = {
-					onDismiss()
-					play(channel)
-				}
-			)
-		} else if (canRemind) {
+		if (canRemind) {
 			ReminderAction(Reminder(channel.id, channel.name, show.title, start.millis, end.millis))
 		}
+		PanelAction(
+			text = stringResource(if (show.isRunning(now)) R.string.watch_live else R.string.watch_channel_live),
+			icon = R.drawable.lucide_play,
+			onClick = {
+				onDismiss()
+				play(channel)
+			}
+		)
 		show.description?.let { PanelText(it, Modifier.padding(vertical = 8.dp)) }
 	}
 }

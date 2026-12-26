@@ -6,6 +6,7 @@
 	<string name="program_now">Now, since %s</string>
 	<string name="program_show_facts">%1$s, %2$s – %3$s, %4$s</string>
 	<string name="watch_live">Watch live</string>
+	<string name="watch_channel_live">Watch channel live</string>
 
 	<string name="reminder_add">Remind me</string>
 	<string name="reminder_remove">Delete reminder</string>

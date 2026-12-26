@@ -6,6 +6,7 @@
 	<string name="program_now">Jetzt, seit %s Uhr</string>
 	<string name="program_show_facts">%1$s, %2$s – %3$s Uhr, %4$s</string>
 	<string name="watch_live">Live ansehen</string>
+	<string name="watch_channel_live">Sender live ansehen</string>
 
 	<string name="reminder_add">Erinnern</string>
 	<string name="reminder_remove">Erinnerung löschen</string>
