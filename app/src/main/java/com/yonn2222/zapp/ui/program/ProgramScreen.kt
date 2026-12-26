@@ -39,10 +39,14 @@ import com.yonn2222.zapp.data.reminders.reminderId
 import com.yonn2222.zapp.ui.components.GlassChip
 import com.yonn2222.zapp.ui.components.GlassIconButton
 import com.yonn2222.zapp.ui.components.HeaderPage
+import com.yonn2222.zapp.ui.components.kinoClickable
 import com.yonn2222.zapp.ui.components.pageStatus
+import com.yonn2222.zapp.ui.live.playChannel
 import com.yonn2222.zapp.ui.television.FocusRow
+import com.yonn2222.zapp.ui.theme.KinoShapes
 import com.yonn2222.zapp.ui.theme.KinoSpacing
 import com.yonn2222.zapp.ui.theme.KinoType
+import com.yonn2222.zapp.ui.theme.isTelevision
 import kotlin.time.Duration.Companion.minutes
 import kotlinx.coroutines.delay
 import org.joda.time.DateTime
@@ -128,13 +132,16 @@ private fun ChannelDayRow(
 	onShowClick: (ProgramShow) -> Unit
 ) {
 	val channel = channelDay.channel
+	val play = playChannel()
 	val firstShow = remember(channelDay) { channelDay.shows.indexOfFirst { !it.isOver(now) }.coerceAtLeast(0) }
 
 	Column(Modifier.padding(top = KinoSpacing.AboveRow)) {
 		Row(
 			modifier = Modifier
 				.padding(horizontal = KinoSpacing.PageMargin)
-				.semantics(mergeDescendants = true) { heading() },
+				.semantics(mergeDescendants = true) { heading() }
+				// On televisions it would be one more stop between the rows
+				.kinoClickable(KinoShapes.Key, isEnabled = !isTelevision()) { play(channel) },
 			horizontalArrangement = Arrangement.spacedBy(12.dp),
 			verticalAlignment = Alignment.CenterVertically
 		) {
