@@ -1,0 +1,1 @@
+Im Programm öffnet ein Tipp auf den Sendernamen den Sender. Auch im Fenster jeder Sendung gibt es jetzt einen Knopf dafür.

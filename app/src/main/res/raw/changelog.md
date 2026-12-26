@@ -1,3 +1,7 @@
+# 2.0.1
+
+* Im Programm öffnet ein Tipp auf den Sendernamen den Sender. Auch im Fenster jeder Sendung gibt es jetzt einen Knopf dafür.
+
 # 2.0.0
 Die erste Version von Zapp Next. Sie wird neben dem alten Zapp installiert.
 

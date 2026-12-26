@@ -1,3 +1,7 @@
+# 2.0.1
+
+* A tap on the name of a channel in the programme starts it. The window of every show has a button for that now, too.
+
 # 2.0.0
 The first version of Zapp Next. It is installed next to the old Zapp.
 
